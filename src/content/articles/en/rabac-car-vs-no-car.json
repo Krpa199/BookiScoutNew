@@ -33,7 +33,7 @@
   "tableData": [
     {
       "name": "Bus Rabac–Labin (Autotrans/Arriva)",
-      "price": "€2.30–2.80 one way",
+      "price": "€2.00–2.80 one way",
       "rating": "Best for budget",
       "distance": "About 20 min, ~5 km"
     },
@@ -51,7 +51,7 @@
     },
     {
       "name": "Parking, Rabac car parks",
-      "price": "€1.50–5/hour, about €4–10/day",
+      "price": "About €1.50/hour, €4–10/day",
       "rating": "Extra cost",
       "distance": "Central lots near the harbour"
     },
@@ -62,11 +62,11 @@
       "distance": "Waterfront promenade, 1–2 km end to end"
     }
   ],
-  "imageUrl": "https://images.unsplash.com/photo-1739755699494-11c828c445ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw5fHxSYWJhYyUyMGNhciUyMHZzJTIwbm8lMjBjYXJ8ZW58MHwwfHx8MTc5NTg3NDYwOXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "A black and white photo of cars parked in a parking lot",
-  "imageCredit": "_ Smith",
-  "imageCreditUrl": "https://unsplash.com/@smithclukas",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rabac_Bucht_-_panoramio.jpg/1280px-Rabac_Bucht_-_panoramio.jpg",
+  "imageAlt": "Rabac harbour with excursion boats at sunset",
+  "imageCredit": "Finox (CC BY 3.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Rabac_Bucht_-_panoramio.jpg",
+  "imageSource": "wikimedia",
   "destination": "rabac",
   "destinationName": "Rabac",
   "region": "istria",

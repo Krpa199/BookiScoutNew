@@ -1,0 +1,65 @@
+{
+  "title": "Istina o Karlovcu kao jednodnevnom izletu",
+  "metaDescription": "Isplati li se jednodnevni izlet iz Zagreba do Karlovca? Stvarne cijene autobusa, troškovi Aquatike i dvorca Dubovac, potrebno vrijeme i tko bi trebao preskočiti ovaj izlet.",
+  "quickAnswer": "Karlovac nije zamjena za Plitvice niti odredište za cijeli dan. Mnogi putnici pretpostavljaju da put od 55 km od Zagreba traži cijeli dan i organizirani izlet. Zapravo su potrebna oko 4–5 sati i autobusna karta od 6–8 €. Karlovac vrijedi posjetiti radi opuštenog izleta uz rijeku i tvrđavu, a ne zbog velikih znamenitosti.",
+  "content": "## Mit 1: Karlovac zahtijeva cijeli dan\n\n**Stvarnost:** Grad je kompaktan. Zvjezdasti stari grad iz 1579. (Zvijezda) može se razgledati besplatno, dvorac Dubovac nalazi se otprilike 10 minuta hoda uzbrdo od centra, a šetnica uz rijeku Koranu je ravna. Pola dana dovoljno je za Zvijezdu, dvorac i šetnju uz rijeku.\n\n**Bolje:** Dođite do kasnog prijepodneva, ručajte uz rijeku i do popodneva budite na autobusu za povratak.\n\n## Mit 2: Organizirani izlet je pametan izbor\n\n**Stvarnost:** Privatni izleti od vrata do vrata, koji obuhvaćaju Karlovac, dvorac Dubovac i muzej Domovinskog rata, počinju od oko 560 € po grupi do 3 osobe. Autobusi iz Zagreba voze oko 55 minuta, a jednosmjerna karta na glavnom voznom redu Arrive košta otprilike 5,80–7,70 €. Vlak košta oko 4 € u jednom smjeru, ali je sporiji, oko 1 h 15 min.\n\n**Bolje:** Uzmite autobus. Polasci su tijekom dana, primjerice u 09:00, 11:30 i 13:30 iz Zagreba. Prije polaska provjerite vremena povratka, jer su zadnji autobusi navečer rjeđi.\n\n## Mit 3: Aquatika opravdava put\n\n**Stvarnost:** Aquatika je jedini slatkovodni akvarij u Hrvatskoj i obuhvaća rijeke Koranu, Kupu, Mrežnicu i Dobru. Ulaznica za odrasle košta 12 €, za studente i umirovljenike 8 €, za djecu od 3 do 14 godina 7 €, a obiteljska ulaznica 24 €. Posjetitelji kažu da razgledavanje traje 30–45 minuta. Većina putnika precjenjuje ovu stanicu: odrasli bez djece za 12 € dobiju manje od sat vremena gledanja u akvarije.\n\n**Bolje:** Idite s djecom ili preskočite Aquatiku i vrijeme provedite u Dubovačkoj kuli (jeftina ulaznica; muzej je zatvoren ponedjeljkom).\n\n## Mit 4: Karlovac je manja verzija Plitvica\n\n**Stvarnost:** Četiri rijeke daju gradu karakter, ali je riječ o mirnom, ravnom gradu s planom iz doba Habsburške Monarhije. Nema velikih slapova ni glavnih spomenika.\n\n**Bolje:** Promatrajte ga kao lak i jeftin odmor. Karlovac je dobra stanica na putu prema obali ili Plitvicama. Nije pravi izbor ako imate samo jedan dan za najpoznatije hrvatske znamenitosti.\n\n## Tko bi trebao preskočiti Karlovac, a tko ga posjetiti\n\n**Idite ako:** imate slobodno pola dana u Zagrebu, volite tvrđave i šetnje uz rijeku ili putujete s djecom. Ukupno oko 15–25 € po osobi pokriva autobus, jednu ili dvije ulaznice i ručak.\n\n**Preskočite ako:** imate samo 1–2 dana u regiji, tražite dramatične krajolike ili očekujete noćni život i velike muzeje. Uski vremenski okvir za povratak u Zagreb još je jedan razlog za preskakanje ako ne volite planirati prema voznim redovima.\n\n**Insajderski savjet:** Krajem ljeta održava se festival Karlovac Beer Days, jedini period kad je grad živahan. Vrijedi ga uvrstiti u plan, ali autobus za povratak rezervirajte unaprijed.",
+  "faq": [
+    {
+      "question": "Ali nije li organizirani izlet iz Zagreba jednostavniji?",
+      "answer": "Jeste, ali je mnogo skuplji. Privatni izleti počinju od oko 560 € po grupi do 3 osobe, dok autobusna karta košta oko 6–8 € u jednom smjeru, a putovanje traje oko 55 minuta."
+    },
+    {
+      "question": "Koliko vremena trebam u Karlovcu?",
+      "answer": "Četiri do šest sati dovoljno je, uključujući put do starog grada, dvorca Dubovac i obale rijeke. Aquatika dodaje oko 45 minuta."
+    },
+    {
+      "question": "Vrijedi li Aquatika 12 €?",
+      "answer": "Za obitelji da. Obiteljska ulaznica od 24 € pokriva 2 odrasle osobe i do 3 djece. Za odrasle koji putuju sami posjet je kratak i mnogi ga smatraju preskupim."
+    },
+    {
+      "question": "Je li vlak ili autobus bolji iz Zagreba?",
+      "answer": "Autobus je brži, oko 55 minuta, i ima više polazaka. Vlak košta oko 4 € u jednom smjeru, ali traje oko 1 h 15 min i vozi rjeđe."
+    }
+  ],
+  "tableData": [
+    {
+      "name": "Mit 1: Treba cijeli dan",
+      "price": "4–6 sati dovoljno je za znamenitosti",
+      "rating": "Pola dana autobusom",
+      "distance": "Štedi vrijeme za Zagreb"
+    },
+    {
+      "name": "Mit 2: Organizirani izlet je pravi način",
+      "price": "Privatni izleti od oko 560 € po grupi od 3 osobe",
+      "rating": "Autobus oko 6–8 € u jednom smjeru",
+      "distance": "Izleti koštaju mnogo više"
+    },
+    {
+      "name": "Mit 3: Aquatika je glavni razlog posjeta",
+      "price": "12 € za odrasle, oko 30–45 minuta unutra",
+      "rating": "Preskočite ili idite samo s djecom",
+      "distance": "Izbjegavate skup kratki posjet"
+    },
+    {
+      "name": "Mit 4: To je mini Plitvice",
+      "price": "Nema slapova, ravan grad zvjezdastog oblika",
+      "rating": "Plitvice ili Rastoke",
+      "distance": "Postavlja točna očekivanja"
+    }
+  ],
+  "imageAlt": "Lijep vrtni krajolik s toparijem i gredicom s cvijećem u Karlovcu, Hrvatska.",
+  "imageUrl": "https://images.pexels.com/photos/32680625/pexels-photo-32680625.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "imageCredit": "Boris Hamer",
+  "imageCreditUrl": "https://www.pexels.com/@borishamer",
+  "imageSource": "pexels",
+  "generatedAt": "2026-11-28T14:04:19.456Z",
+  "destination": "karlovac",
+  "destinationName": "Karlovac",
+  "region": "continental",
+  "theme": "worth-the-day-trip",
+  "lat": 45.4929,
+  "lng": 15.5553,
+  "slug": "karlovac-worth-the-day-trip",
+  "language": "hr",
+  "updatedAt": "2026-11-28T14:13:12.445Z"
+}
