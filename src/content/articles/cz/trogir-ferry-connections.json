@@ -1,8 +1,8 @@
 {
-  "title": "Trajektové trasy a ostrovní spojení z Trogiru 2026: Přímý průvodce",
-  "metaDescription": "Proplujte trogirským trajektovým systémem pro ostrovní výlety v roce 2026. Získejte přímé rady k trasám na Čiovo, Šoltu a Drvenik Veli/Mali. Pokryta klíčová spojení.",
+  "title": "Trajektové trasy a ostrovní spojení z Trogiru 2027: Přímý průvodce",
+  "metaDescription": "Proplujte trogirským trajektovým systémem pro ostrovní výlety v roce 2027. Získejte přímé rady k trasám na Čiovo, Šoltu a Drvenik Veli/Mali. Pokryta klíčová spojení.",
   "slug": "trogir-ferry-connections",
-  "content": "## Trajekty a přístup k ostrovům z Trogiru: Jaká je realita\n\nNenechte se mýlit iluzemi – Trogir není ideální startovní bod pro ostrovní turistiku na Hvar. To je Split.\n\nTady je to, co potřebujete vědět o ostrovních spojeních z Trogiru:\n\n*   **Drvenik Veli a Drvenik Mali:** Společnost Jadrolinija provozuje trajekty pro auta ze Segetu Donji (kousek na západ od Trogiru). Z trogirské nábřežní promenády odplouvají i lodě pouze pro pasažéry. Kontrolujte jízdní řády; mimo sezónu jsou méně časté.\n*   **Přístup na Čiovo:** Trogir je s ostrovem Čiovo spojen dvěma mosty. Z centra Trogiru na Čiovo není potřeba trajekt. Přístup je přímý a stálý.\n*   **Klíčový je Split:** Pro hlavní ostrovní destinace, jako jsou Hvar, Brač nebo Vis, musíte cestovat do přístavu ve Splitu. Bura Line nabízí rychlé katamarány ze Slatine (na Čiovu) do Splitu.\n*   **Spojení na Šoltu:** Přímé trajektové spoje z Trogiru na Šoltu jsou omezené. Nejspolehlivější spojení na Šoltu (Rogač) vedou přes Split trajektem Jadrolinija, nebo zajištěním soukromého převozu lodí z Trogiru.\n*   **Sezónnost:** Mimo hlavní letní sezónu (červen–srpen) se jízdní řády trajektů výrazně zkracují. Vždy si ověřte aktuální jízdní řády přímo u dopravců jako Jadrolinija nebo místních lodních společností.",
+  "content": "## Trajekty a přístup k ostrovům z Trogiru: Jaká je realita\n\nNenechte se mýlit iluzemi – Trogir není ideální startovní bod pro ostrovní turistiku na Hvar. To je Split.\n\nTady je to, co potřebujete vědět o ostrovních spojeních z Trogiru:\n\n*   **Drvenik Veli a Drvenik Mali:** Společnost Jadrolinija provozuje trajekty pro auta z přístavu Soline v Trogiru. Z trogirské nábřežní promenády odplouvají i lodě pouze pro pasažéry. Kontrolujte jízdní řády; mimo sezónu jsou méně časté.\n*   **Přístup na Čiovo:** Trogir je s ostrovem Čiovo spojen mostem. Z centra Trogiru na Čiovo není potřeba trajekt. Přístup je přímý a stálý.\n*   **Klíčový je Split:** Pro hlavní ostrovní destinace, jako jsou Hvar, Brač nebo Vis, musíte cestovat do přístavu ve Splitu. Bura Line nabízí rychlé katamarány ze Slatine (na Čiovu) do Splitu.\n*   **Spojení na Šoltu:** Přímé trajektové spoje z Trogiru na Šoltu jsou omezené. Nejspolehlivější spojení na Šoltu (Rogač) vedou přes Split trajektem Jadrolinija, nebo zajištěním soukromého převozu lodí z Trogiru.\n*   **Sezónnost:** Mimo hlavní letní sezónu (červen–srpen) se jízdní řády trajektů výrazně zkracují. Vždy si ověřte aktuální jízdní řády přímo u dopravců jako Jadrolinija nebo místních lodních společností.",
   "faq": [
     {
       "question": "Mohu se dostat přímo z Trogiru na Hvar?",
@@ -10,7 +10,7 @@
     },
     {
       "question": "Jaký je nejlepší způsob, jak se dostat z Trogiru na ostrovy Drvenik?",
-      "answer": "Využijte trajekt pro auta společnosti Jadrolinija ze Segetu Donji nebo osobní loď přímo z trogirské promenády."
+      "answer": "Využijte trajekt pro auta společnosti Jadrolinija z přístavu Soline v Trogiru nebo osobní loď přímo z trogirské promenády."
     },
     {
       "question": "Jede z Trogiru přímý trajekt na Šoltu?",
@@ -31,5 +31,6 @@
   "language": "cz",
   "generatedAt": "2026-02-19T11:36:40.694Z",
   "lat": 43.5167,
-  "lng": 16.25
+  "lng": 16.25,
+  "updatedAt": "2026-12-03T19:46:39.419Z"
 }

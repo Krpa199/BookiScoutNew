@@ -1,8 +1,8 @@
 {
-  "title": "Trogir: Trajekti i Povezanost s Otocima 2026. (Izravni Vodič)",
-  "metaDescription": "Saznajte kako funkcionira sustav trajekata u Trogiru za obilazak otoka 2026. godine. Direktni savjeti o linijama za Čiovo, Šoltu te Drvenik Veli/Mali. Pokrivene ključne veze.",
+  "title": "Trogir: Trajekti i Povezanost s Otocima 2027. (Izravni Vodič)",
+  "metaDescription": "Saznajte kako funkcionira sustav trajekata u Trogiru za obilazak otoka 2027. godine. Direktni savjeti o linijama za Čiovo, Šoltu te Drvenik Veli/Mali. Pokrivene ključne veze.",
   "slug": "trogir-ferry-connections",
-  "content": "## Trogirski trajekti i pristup otocima: Stvarnost\n\nNe nasjedajte na marketinške slogane—Trogir nije vaša glavna polazna točka za obilazak Hvara. To je Split.\n\nEvo što trebate znati o otočnim vezama iz Trogira:\n\n*   **Drvenik Veli i Drvenik Mali:** Jadrolinija upravlja trajektnim linijama za automobile iz Segeta Donjeg (zapadno od Trogira). Manji brodovi za putnike također polaze s trogirskog gradskog pristaništa. Provjerite raspored; izvan sezone su rjeđi.\n*   **Pristup Čiovu:** Trogir je s Čiovom spojen dvama mostovima. Iz Trogira za Čiovo nije potreban trajekt. Pristup je izravan i stalan.\n*   **Split je ključan:** Za glavne otočne destinacije poput Hvara, Brača ili Visa, morate ići do trajektne luke u Splitu. Bura Line nudi brze katamaranske veze iz Trogira (preko Slatina na Čiovu) prema Splitu.\n*   **Povezanost sa Šoltom:** Izravne trajektne veze iz Trogira za Šoltu su ograničene. Najpouzdanije veze za Šoltu (Rogač) su preko Splita Jadrolinijinim trajektom ili privatnim transferom brodom iz Trogira.\n*   **Sezonalnost:** Raspored trajekata drastično se smanjuje izvan vrhunca ljeta (lipanj-kolovoz). Uvijek provjerite trenutne vozne redove izravno kod prijevoznika poput Jadrolinije ili lokalnih brodarskih tvrtki.",
+  "content": "## Trogirski trajekti i pristup otocima: Stvarnost\n\nNe nasjedajte na marketinške slogane—Trogir nije vaša glavna polazna točka za obilazak Hvara. To je Split.\n\nEvo što trebate znati o otočnim vezama iz Trogira:\n\n*   **Drvenik Veli i Drvenik Mali:** Jadrolinija upravlja trajektnim linijama za automobile iz luke Soline u Trogiru. Manji brodovi za putnike također polaze s trogirskog gradskog pristaništa. Provjerite raspored; izvan sezone su rjeđi.\n*   **Pristup Čiovu:** Trogir je s Čiovom spojen mostom. Iz Trogira za Čiovo nije potreban trajekt. Pristup je izravan i stalan.\n*   **Split je ključan:** Za glavne otočne destinacije poput Hvara, Brača ili Visa, morate ići do trajektne luke u Splitu. Bura Line nudi brze katamaranske veze iz Trogira (preko Slatina na Čiovu) prema Splitu.\n*   **Povezanost sa Šoltom:** Izravne trajektne veze iz Trogira za Šoltu su ograničene. Najpouzdanije veze za Šoltu (Rogač) su preko Splita Jadrolinijinim trajektom ili privatnim transferom brodom iz Trogira.\n*   **Sezonalnost:** Raspored trajekata drastično se smanjuje izvan vrhunca ljeta (lipanj-kolovoz). Uvijek provjerite trenutne vozne redove izravno kod prijevoznika poput Jadrolinije ili lokalnih brodarskih tvrtki.",
   "faq": [
     {
       "question": "Mogu li doći na Hvar izravno iz Trogira?",
@@ -10,7 +10,7 @@
     },
     {
       "question": "Koji je najbolji način za dolazak do otoka Drvenika iz Trogira?",
-      "answer": "Koristite Jadrolinijin trajekt za automobile iz Segeta Donjeg ili brod za putnike izravno s trogirskog gradskog pristaništa."
+      "answer": "Koristite Jadrolinijin trajekt za automobile iz luke Soline u Trogiru ili brod za putnike izravno s trogirskog gradskog pristaništa."
     },
     {
       "question": "Postoji li izravni trajekt iz Trogira za Šoltu?",
@@ -31,5 +31,6 @@
   "language": "hr",
   "generatedAt": "2026-02-19T11:37:55.994Z",
   "lat": 43.5167,
-  "lng": 16.25
+  "lng": 16.25,
+  "updatedAt": "2026-12-03T19:46:39.419Z"
 }
