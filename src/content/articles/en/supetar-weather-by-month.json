@@ -1,0 +1,76 @@
+{
+  "title": "Supetar Weather by Month 2027: Temperature, Rain, Sea",
+  "metaDescription": "Month-by-month Supetar weather for 2027: air temperatures, rainfall in mm, and Adriatic sea temperatures from January to December on Brač island.",
+  "slug": "supetar-weather-by-month",
+  "content": "## Supetar Climate at a Glance\n\nSupetar sits on the north coast of Brač island and has a Mediterranean climate (Köppen Csa) with hot, dry summers and mild, wet winters. The yearly average temperature is about 14°C, and annual rainfall is roughly 1,200 mm. The town gets around 2,700 hours of sunshine a year.\n\n## Supetar Weather by Month\n\n### January and February\nDaytime highs are 11–12°C and nights drop to 3–5°C. Rainfall is about 90 mm in January and 80 mm in February, spread over roughly 12–13 days each month. Sea temperature is 13–14°C, and February is usually the coldest month for the water. Snow is rare on the coast.\n\n### March and April\nHighs climb from about 15°C in March to 18°C in April. Rain eases to 82 mm and then 73 mm. The sea stays at 14–15°C, which is too cold for most people to swim. Days get long enough for 6–7 hours of sun on average.\n\n### May and June\nMay highs reach about 23°C, with about 60 mm of rain. The sea is around 18°C, so only short dips are realistic. June brings highs near 27°C, about 61 mm of rain and a sea of 22.5°C, the first month when swimming is comfortable for most people.\n\n### July and August\nHighs are around 31°C, and nights stay at 18–19°C. July is the driest month with about 38 mm of rain and only 3–9 wet days, depending on the dataset. August has about 53 mm, mostly from short thunderstorms. The sea reaches 24.7°C in July and 25°C in August, the peak of the year.\n\n### September and October\nSeptember is still warm at about 26°C, with a sea of about 24°C. Rain rises to about 68 mm. October highs drop to about 22°C, rain climbs to about 93 mm, and the sea cools to about 20°C.\n\n### November and December\nNovember is the wettest month, with about 120 mm of rain over 9 or more rainy days and highs near 16°C. The sea is still 18°C early in the month, falling to about 16°C in December. December highs are about 12°C, with about 90–120 mm of rain depending on the station.\n\n## Sea Temperature in Supetar\n\nSwimming is comfortable from June to October, when the water stays above roughly 20°C. The seasonal averages are about 14°C in winter, 15°C in spring, 24°C in summer and 20–21°C in autumn. Single-day readings vary by several degrees. August water has ranged from about 22°C to 28°C over the years.\n\n## Local Weather Tips\n\n- **Don't judge May by the air.** Air of 23°C feels like summer, but the sea is only about 18°C. The September sea at 24°C is far warmer than the May sea, even though the air is similar.\n- **Check the wind, not just the forecast.** Cold, dry bura winds from the north-east can make the sea choppy in winter and spring. They sometimes disrupt the Split–Supetar ferry, which takes about 50 minutes. The summer afternoon maestral is a steady sea breeze that cools the coast.\n- **Expect the southerly jugo to bring rain.** It is a warm, humid wind that brings cloud and heavy showers, most often in October and November.\n- **Pack by month.** A rain jacket is useful from October to April. Between June and September, light clothing, sun protection and water shoes for the pebble beaches are enough.\n\n## Frequently Used Climate Figures\n\nTemperatures and rainfall figures differ by a few degrees and millimetres between weather stations. Treat each number as a typical range rather than a forecast.",
+  "faq": [
+    {
+      "question": "What is the hottest month in Supetar?",
+      "answer": "July and August are the hottest, with average daytime highs of about 31°C. Heatwaves can push temperatures above 35°C. Nights stay around 18–19°C."
+    },
+    {
+      "question": "Which month has the most rain in Supetar?",
+      "answer": "November is the wettest month, with roughly 120 mm of rain on 9 or more days. October and December are also wet, at around 90–120 mm. July is the driest, at about 38 mm."
+    },
+    {
+      "question": "How warm is the sea in Supetar by month?",
+      "answer": "The sea is about 14°C from January to March, 15°C in April and 18°C in May. It is 22.5°C in June, 24.7°C in July and 25°C in August. It cools to about 24°C in September, 20°C in October and 16°C by December."
+    },
+    {
+      "question": "Does it snow in Supetar?",
+      "answer": "Snow is rare in Supetar, because winter highs stay around 11–12°C and nights seldom fall below 3°C. Snow is more likely on Vidova Gora, the highest point of Brač at 778 m."
+    }
+  ],
+  "quickAnswer": "Supetar has a Mediterranean climate. Daytime highs run from about 11°C in January to 31°C in July and August. July is driest (about 38 mm of rain) and November wettest (about 120 mm). Sea temperature ranges from about 14°C in winter to 25°C in August.",
+  "tableData": [
+    {
+      "name": "January",
+      "price": "High 11°C / Rain 90 mm",
+      "rating": "Sea 13.9°C",
+      "distance": "Coldest air month, mild but damp"
+    },
+    {
+      "name": "April",
+      "price": "High 18°C / Rain 73 mm",
+      "rating": "Sea 15.4°C",
+      "distance": "Mild days, sea still cold"
+    },
+    {
+      "name": "June",
+      "price": "High 27°C / Rain 61 mm",
+      "rating": "Sea 22.5°C",
+      "distance": "Swimming season begins"
+    },
+    {
+      "name": "August",
+      "price": "High 31°C / Rain 53 mm",
+      "rating": "Sea 25°C",
+      "distance": "Warmest sea of the year"
+    },
+    {
+      "name": "October",
+      "price": "High 22°C / Rain 93 mm",
+      "rating": "Sea 20.4°C",
+      "distance": "Warm sea, rain returns"
+    },
+    {
+      "name": "November",
+      "price": "High 16°C / Rain 120 mm",
+      "rating": "Sea 18.3°C",
+      "distance": "Wettest month"
+    }
+  ],
+  "imageUrl": "https://images.pexels.com/photos/27651145/pexels-photo-27651145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "imageAlt": "Aerial view of a coastal town with marina and church, set against a backdrop of mountains and sea.",
+  "imageCredit": "Vladimir Srajber",
+  "imageCreditUrl": "https://www.pexels.com/@vladimirsrajber",
+  "imageSource": "pexels",
+  "destination": "supetar",
+  "destinationName": "Supetar",
+  "region": "split-dalmatia",
+  "theme": "weather-by-month",
+  "language": "en",
+  "generatedAt": "2026-12-03T04:52:51.395Z",
+  "lat": 43.3847,
+  "lng": 16.5531
+}
