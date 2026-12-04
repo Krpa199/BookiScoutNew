@@ -1,0 +1,88 @@
+{
+  "title": "Slano Weather by Month: Temperature, Rain & Sea 2027",
+  "metaDescription": "Month-by-month weather in Slano, Croatia: air temperature, rainfall and Adriatic sea temperature from January to December, plus wind and packing notes.",
+  "slug": "slano-weather-by-month",
+  "content": "## Slano Climate at a Glance\n\nSlano is a small Adriatic village on the Dubrovnik Riviera, about 40 km northwest of Dubrovnik. It has a Mediterranean climate: wet, mild winters and long, dry, sunny summers. Annual rainfall is high for the coast, at roughly 1,500 mm, and most of it falls between October and March. Humidity stays high all year.\n\n## Winter: December to February\n\n### January\nJanuary is the coldest month. Daytime highs reach about 11°C, and the sea averages 14°C. Rainfall is about 89 mm. Snow in the village is rare, but the hills behind Slano can turn white during cold spells.\n\n### February\nFebruary is slightly drier, with about 72 mm of rain. The sea is 14.2–14.3°C and daytime air temperatures stay in the low teens. Swimming is possible only for cold-water enthusiasts.\n\n### December\nDecember is damp and mild, with a sea temperature of about 15.7–15.8°C. Rain arrives in frequent fronts, often with southerly wind.\n\n## Spring: March to May\n\n### March and April\nMarch is still unsettled. The sea stays at 14.4°C, which is colder than the air on a sunny afternoon. In April the sea reaches 15.6°C and daytime highs climb to the mid-to-high teens. Evenings still need a jacket.\n\n### May\nMay is the turning point. The sea warms quickly to about 18.6°C. Days are long and mostly sunny, with afternoon highs of about 21–23°C. Sea temperatures from 18°C are tolerable for short swims, but not yet comfortable for most people.\n\n## Summer: June to August\n\n### June\nJune averages 18.1°C at night and 23.8°C by day. Rainfall drops to about 38 mm. The sea reaches 22.8°C, the first month most visitors find comfortable.\n\n### July\nJuly is the driest month, with about 22 mm of rain. Highs are about 29–30°C. Average sea temperature is 25°C, with a recorded range of about 21–29°C depending on wind and upwelling.\n\n### August\nAugust daytime highs are about 28°C and nights about 16°C in some datasets. The sea averages 25.3°C, the warmest of the year. Rain falls on about 5–8 days, usually as short thunderstorms. UV index reaches 7 (high), so midday sun is strong.\n\n## Autumn: September to November\n\n### September\nSeptember keeps the summer sea at 24.3°C, which is warmer than June. Air temperatures ease and the first heavier rain arrives late in the month.\n\n### October\nOctober highs average 19.1°C and lows 14.7°C. Rain falls on about 11 days, totalling about 80 mm. The sea is still 20.6°C, and swimming is common on dry days.\n\n### November\nNovember is the wettest month, at about 165 mm. The sea cools to 18.2°C. Southerly jugo wind brings warm, heavy rain and rough water.\n\n## Sea Conditions and Wind\n\nThe swimming season runs from June to October, when the water stays above about 20°C. Sea temperature lags behind air temperature by about 4–6 weeks, so the water is warmer in September than in June, and coolest in February and March rather than December.\n\n- **Bura** is a cold, dry northeast wind. It gives clear skies and cold air in winter, and can make the sea choppy.\n- **Jugo** is a warm southeast wind. It brings rain, cloud and swell, mainly October to March.\n- **Maestral** is a gentle afternoon sea breeze in summer. It keeps July and August highs bearable.\n\n## Local Tips for Weather Planning\n\n- Slano's beaches are mostly pebble and rock, so water shoes help in every season, and especially when the sea is rough.\n- Check the forecast for jugo before booking boat or Elaphiti-style island trips from nearby ports. Cancellations tend to follow strong southerly wind.\n- Sunshine data for the area is usually taken from Dubrovnik, 23 km away by straight line, so local cloud can differ slightly.\n- Pack a light rain jacket from September to May, and a light layer for summer evenings, which cool to about 16°C.",
+  "faq": [
+    {
+      "question": "What is the rainiest month in Slano, Croatia?",
+      "answer": "November is the wettest month, with about 165 mm of rain. October, December and January are also wet, at roughly 80–90 mm each."
+    },
+    {
+      "question": "What is the sea temperature in Slano by month?",
+      "answer": "The sea is about 14°C in January, 15.6°C in April, 18.6°C in May and 22.8°C in June. It peaks at 25.3°C in July and August, then falls to 24.3°C in September, 20.6°C in October and 18.2°C in November."
+    },
+    {
+      "question": "How hot does Slano get in summer?",
+      "answer": "July and August daytime highs reach about 28–30°C, and nights stay near 16–20°C. The UV index reaches 7 (high) in August, so sun protection is needed."
+    },
+    {
+      "question": "Does it snow in Slano?",
+      "answer": "Snow is rare in the village itself. January highs are about 11°C, and winter precipitation falls almost entirely as rain, though the hills behind the coast can see occasional snow."
+    }
+  ],
+  "quickAnswer": "Slano has mild, wet winters and hot, dry summers. Daytime highs run from about 11°C in January to 30°C in August. The sea is coldest in January (14°C) and warmest in July and August (25°C). November is the wettest month (about 165 mm). July is the driest (about 22 mm).",
+  "tableData": [
+    {
+      "month": "January",
+      "airTemp": "Highs about 11°C",
+      "seaTemp": "14.0°C",
+      "rainfall": "About 89 mm"
+    },
+    {
+      "month": "April",
+      "airTemp": "Highs about 16–18°C",
+      "seaTemp": "15.6°C",
+      "rainfall": "Moderate, about 70–80 mm"
+    },
+    {
+      "month": "June",
+      "airTemp": "18.1°C low / 23.8°C high",
+      "seaTemp": "22.8°C",
+      "rainfall": "About 38 mm"
+    },
+    {
+      "month": "July",
+      "airTemp": "Highs about 29–30°C",
+      "seaTemp": "25.2°C",
+      "rainfall": "About 22 mm (driest month)"
+    },
+    {
+      "month": "August",
+      "airTemp": "Highs about 28–30°C, nights about 16°C",
+      "seaTemp": "25.3°C",
+      "rainfall": "About 24–60 mm, 5–8 rain days"
+    },
+    {
+      "month": "September",
+      "airTemp": "Highs about 25–26°C",
+      "seaTemp": "24.3°C",
+      "rainfall": "Rising, about 70–100 mm"
+    },
+    {
+      "month": "October",
+      "airTemp": "14.7°C low / 19.1°C high",
+      "seaTemp": "20.6°C",
+      "rainfall": "About 80 mm, 11 rain days"
+    },
+    {
+      "month": "November",
+      "airTemp": "Highs about 15°C",
+      "seaTemp": "18.2°C",
+      "rainfall": "About 165 mm (wettest month)"
+    }
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1602870040448-12a366a24374?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw5fHxTbGFubyUyMHdlYXRoZXIlMjBieSUyMG1vbnRofGVufDB8MHx8fDE3OTYzNjM3MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "imageAlt": "brown rocky shore under white clouds during daytime",
+  "imageCredit": "snach",
+  "imageCreditUrl": "https://unsplash.com/@unsnach",
+  "imageSource": "unsplash",
+  "destination": "slano",
+  "destinationName": "Slano",
+  "region": "dubrovnik",
+  "theme": "weather-by-month",
+  "language": "en",
+  "generatedAt": "2026-12-04T05:55:12.154Z",
+  "lat": 42.7897,
+  "lng": 17.8847
+}
