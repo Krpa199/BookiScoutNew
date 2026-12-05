@@ -1,0 +1,76 @@
+{
+  "title": "Stari Grad Weather by Month: 2027 Climate Guide",
+  "metaDescription": "Month-by-month Stari Grad weather for 2027: air temperatures, rainfall in mm and Adriatic sea temperatures from January to December.",
+  "slug": "stari-grad-weather-by-month",
+  "content": "## Stari Grad Climate at a Glance\n\nStari Grad, on the north coast of Hvar island, has a Mediterranean climate (Köppen Csa). Winters are mild and rainy, summers are hot and dry. Annual rainfall is roughly 1,000–1,070 mm, and most of it falls between October and March.\n\n## Stari Grad Weather by Month\n\n| Month | Avg. high | Rainfall | Sea temp |\n|---|---|---|---|\n| January | 9°C | 90 mm | 14°C |\n| February | 11°C | 78 mm | 13–14°C |\n| March | 14°C | 80 mm | 13–14°C |\n| April | 18°C | 69 mm | 14°C |\n| May | 22°C | 57 mm | 17–18°C |\n| June | 27°C | 57 mm | 21°C |\n| July | 30°C | 36 mm | 24°C |\n| August | 29°C | 50 mm | 24–25°C |\n| September | 25°C | 67 mm | 22–23°C |\n| October | 19°C | 91 mm | 20°C |\n| November | 14°C | 113 mm | 17–18°C |\n| December | 11°C | 116 mm | 15–16°C |\n\nValues are long-term averages and vary by a few degrees between data sets.\n\n## Winter: December to February\n\nDaytime highs sit at 9–11°C and nights fall to around 4–7°C. Snow is rare on the coast. December is the wettest month of the year at about 116 mm, and January still brings around 90 mm over roughly 8 rainy days. The sea is at its coolest, 13–16°C, which is too cold for casual swimming without a wetsuit.\n\n## Spring: March to May\n\nMarch averages 14°C with 80 mm of rain. April reaches 18°C, and rain eases to 69 mm, but the sea stays near 14°C. In May, highs reach about 22°C and rainfall drops to 57 mm over around 6 days. The sea is 17–18°C.\n\nSpring air feels warmer than the water. The sea is cooler than the air from autumn through spring and only overtakes it in the summer months.\n\n## Summer: June to August\n\nJune averages 27°C and the sea reaches 21°C. July is the peak: highs near 30°C, only 36 mm of rain (about 3–5 rainy days), and around 11.7 hours of daily sunshine. August is similar, at 29°C with 50 mm, and the sea is at its warmest at 24–25°C. Heatwaves above 35°C occur in some years, and brief thunderstorms are the usual form of summer rain.\n\n## Autumn: September to November\n\nSeptember keeps 25°C highs and 22–23°C water, but rain rises to 67 mm. October drops to 19°C with 91 mm, and the sea is still 20°C. November is the wettest month in most data sets, with 113 mm or more over 9–13 rainy days, 14°C highs and sea around 17–18°C.\n\n## Wind and Sea Conditions\n\nThe Adriatic is shaped mostly by two winds. The bura is a cold, dry northeasterly that brings clear skies and rough sea in the cooler months. The jugo is a humid southerly that brings cloud, rain and swell, mainly in autumn and winter. Stari Grad sits at the head of a long, narrow, sheltered bay, so the harbour water is calmer than the open channel. Ferry crossings from Split can still be disrupted in strong bura, so check the Jadrolinija schedule on the day of travel.\n\n## Local Tips\n\n- Pack a light rain jacket for any month except July. Even August averages around 4 rainy days.\n- Swim from late June to late September for water of 21–25°C. Sea temperatures in May are tempting on a 22°C day, but at 17–18°C most visitors manage only a short dip.\n- Winter forecasts for the island often differ from the mainland. Stari Grad is on the sheltered north side, so it can be drier than the south coast when the jugo blows.\n- Use the Stari Grad Plain (a UNESCO-listed ancient Greek landscape) for walks and cycling in April–May and October. Temperatures of 18–22°C suit it better than July's heat.\n\n## Verdict on Shoulder-Month Sea Temperatures\n\nTrips planned around April or early May \"for the sea\" are a mistake. Water at 14–17°C is cold, and the warm air is misleading. If swimming matters, book June at the earliest.",
+  "faq": [
+    {
+      "question": "What is the hottest month in Stari Grad?",
+      "answer": "July is the hottest month, with average highs of about 30°C. August is close behind at around 29°C. July is also the driest month, with roughly 36 mm of rain."
+    },
+    {
+      "question": "What is the sea temperature in Stari Grad by month?",
+      "answer": "The sea is coldest in February and March at 13–14°C and warms to 17–18°C in May and 21°C in June. It peaks at 24–25°C in July and August, then falls to 20°C in October and about 15–16°C in December."
+    },
+    {
+      "question": "Which months are the rainiest in Stari Grad?",
+      "answer": "November and December are the wettest, with roughly 113–116 mm each. October and January are next at around 90 mm. Annual rainfall totals roughly 1,000–1,070 mm."
+    },
+    {
+      "question": "Does it snow in Stari Grad?",
+      "answer": "Snow is rare. January highs average about 9°C and nights are above freezing on most days. Occasional cold bura spells can bring brief frost or a light snowfall."
+    }
+  ],
+  "quickAnswer": "Stari Grad has hot, dry summers and mild, wet winters. July is the warmest month (about 30°C high) and driest (36 mm). Sea temperatures peak at 24–25°C in July and August. November and December are the wettest months, at 113–116 mm each, and the sea cools to 14°C in winter.",
+  "tableData": [
+    {
+      "name": "January",
+      "price": "9°C high / 90 mm rain",
+      "rating": "Sea 14°C",
+      "distance": "Cool, wet"
+    },
+    {
+      "name": "April",
+      "price": "18°C high / 69 mm rain",
+      "rating": "Sea 14°C",
+      "distance": "Mild, changeable"
+    },
+    {
+      "name": "May",
+      "price": "22°C high / 57 mm rain",
+      "rating": "Sea 17–18°C",
+      "distance": "Warm days, cool sea"
+    },
+    {
+      "name": "July",
+      "price": "30°C high / 36 mm rain",
+      "rating": "Sea 24°C",
+      "distance": "Hottest, driest"
+    },
+    {
+      "name": "September",
+      "price": "25°C high / 67 mm rain",
+      "rating": "Sea 22–23°C",
+      "distance": "Warm sea, first rain"
+    },
+    {
+      "name": "November",
+      "price": "14°C high / 113 mm rain",
+      "rating": "Sea 17–18°C",
+      "distance": "Wettest period"
+    }
+  ],
+  "imageUrl": "https://images.pexels.com/photos/18585871/pexels-photo-18585871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "imageAlt": "Explore the picturesque aerial view of Stari Grad's charming harbor.",
+  "imageCredit": "Stefan Prutsch",
+  "imageCreditUrl": "https://www.pexels.com/@stefanprutschphotography",
+  "imageSource": "pexels",
+  "destination": "stari-grad",
+  "destinationName": "Stari Grad",
+  "region": "split-dalmatia",
+  "theme": "weather-by-month",
+  "language": "en",
+  "generatedAt": "2026-12-05T14:08:55.754Z",
+  "lat": 43.1842,
+  "lng": 16.595
+}
