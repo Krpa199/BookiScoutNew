@@ -1,0 +1,64 @@
+{
+  "title": "Varaždin Weather by Month: Temperatures and Rain 2027",
+  "metaDescription": "Month-by-month weather in Varaždin, Croatia: average highs and lows, rainfall, snow and river and lake conditions, with a data table and FAQ for 2027.",
+  "slug": "varazdin-weather-by-month",
+  "content": "## Varaždin Climate at a Glance\n\nVaraždin lies in northern Croatia, in the Drava river plain close to the Slovenian and Hungarian borders. The climate is humid continental to temperate (Köppen Cfb). The year-round average is about 11–13°C, and annual precipitation is roughly 900–1,300 mm depending on the dataset. Figures below are rounded averages, and individual years vary by several degrees.\n\n## Sea Conditions: There Are None\n\nVaraždin is an inland city. The nearest Adriatic coast is more than 200 km away, so there is no sea temperature to plan around. Water conditions here mean the Drava river, the Varaždin lake reservoir and the thermal pools at Varaždinske Toplice, roughly 20 km away. Lake and river water is cold until June and comfortable for swimming from late June to early September. Thermal pools are heated and usable all year.\n\n## Varaždin Weather by Month\n\n### January: Coldest Month\nHighs of 2–4°C and lows of -2 to -4°C. Frost is routine and snow is possible on a few days. Rainfall is lowest of the year (about 40–75 mm depending on source). Fog is common on the Drava plain.\n\n### February\nHighs of 5–6°C, lows around -1 to -2°C. Snow and sleet remain possible, and a thaw can arrive late in the month.\n\n### March\nHighs of 11°C, lows of 1–3°C. Mornings stay near freezing. Roughly 50–75 mm of rain falls across 10 or so wet days.\n\n### April\nHighs of 16–17°C, lows of 5–7°C. Weather is changeable, with sun and showers on the same day. A light waterproof jacket is enough.\n\n### May\nHighs of 20–21°C, lows of 9–10°C. May is one of the wettest months, with 70–170 mm in the datasets and many wet days. Days are long and green, but rain is frequent.\n\n### June\nHighs of 24–25°C, lows of 13–14°C. Rain comes mainly as short, heavy thunderstorms, with 95–135 mm for the month.\n\n### July\nHighs of 27°C, lows of 15°C. Heat waves can push daytime temperatures above 32°C. Storms are common in the late afternoon.\n\n### August\nWarmest alongside July, with highs of 27–28°C and lows of about 15°C. It is usually the driest summer month (about 85 mm), though humidity stays high.\n\n### September\nHighs of 21–22°C, lows of 11–12°C. Early September stays summery. Rainfall is among the year's highest, at 85–140 mm, and the second half of the month cools quickly.\n\n### October\nHighs of 15–16°C, lows of 4–6°C. Mornings bring fog and the first light frosts. Rain is moderate to heavy at 80–120 mm.\n\n### November\nHighs of 8–10°C, lows of 3–4°C. The sky is often overcast and daylight shortens. Rain or sleet is frequent, and snow is occasional.\n\n### December\nHighs of 4–5°C, lows around 0°C to -1°C. Temperatures hover near freezing. Snow is possible but not reliable. Short days mean sunset before 16:30.\n\n## Rain and Snow Patterns\n\nVaraždin has no true dry season. The wettest periods are May–June and September, and winter is the driest stretch. Snow accounts for roughly 12% of annual precipitation, mostly December to February. Summer rain usually arrives as short thunderstorms, not all-day drizzle.\n\n## Local Tips for Reading the Forecast\n\n- Fog settles over the Drava plain on cold, still mornings from October to February. It often burns off by midday.\n- Pack a compact umbrella for every month except January and February, when a warm coat matters more.\n- The cobbled Old Town and the park-like Varaždin Cemetery are easy to walk in dry weather but slippery after rain or frost. Wear shoes with grip from November to March.\n- Evenings cool by 10–12°C after hot July days, so a light layer is useful even in summer.\n- Do not plan on beach weather in the city. If sea swimming is the goal, treat Varaždin as a separate inland trip.\n\n## Data Notes\n\nClimate datasets for Varaždin disagree on rainfall, with annual totals from about 900 mm to over 1,200 mm. Use the ranges above as a guide, not a forecast. Check a short-range forecast a few days before travel.",
+  "faq": [
+    {
+      "question": "What is the hottest month in Varaždin?",
+      "answer": "July and August are the hottest, with average highs of 27–28°C and lows around 15°C. Heat waves can push afternoons above 32°C."
+    },
+    {
+      "question": "Does it snow in Varaždin?",
+      "answer": "Yes. Snow falls mainly from December to February and accounts for roughly 12% of yearly precipitation. Cover is irregular, and temperatures hover around freezing, so thaws are common."
+    },
+    {
+      "question": "Which month has the most rain in Varaždin?",
+      "answer": "May and September are usually the wettest. Some datasets also show June as very wet, with 95–135 mm. January is typically the driest month."
+    },
+    {
+      "question": "Is there a sea or beach near Varaždin?",
+      "answer": "No. Varaždin is inland, over 200 km from the Adriatic. Local water options are the Drava river, the Varaždin lake reservoir and the thermal pools at Varaždinske Toplice, about 20 km away."
+    }
+  ],
+  "quickAnswer": "Varaždin has a continental climate. January is coldest, with highs near 3°C and lows near -3°C. July and August are warmest, with highs of 27–28°C. Rain falls all year, with peaks in May–June and September. There is no sea here, since the Adriatic is more than 200 km away.",
+  "tableData": [
+    {
+      "month": "January",
+      "avgHigh": "3°C",
+      "avgLow": "-3°C to -2°C",
+      "rain": "40–75 mm, some snow"
+    },
+    {
+      "month": "April",
+      "avgHigh": "16–17°C",
+      "avgLow": "5–7°C",
+      "rain": "65–70 mm"
+    },
+    {
+      "month": "July",
+      "avgHigh": "27°C",
+      "avgLow": "15°C",
+      "rain": "90–100 mm, thunderstorms"
+    },
+    {
+      "month": "October",
+      "avgHigh": "15–16°C",
+      "avgLow": "4–6°C",
+      "rain": "80–120 mm"
+    }
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1502542210750-7c978b400449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHwxfHxDcm9hdGlhJTIwaGlzdG9yaWMlMjB0b3duJTIwZXVyb3BlfGVufDB8MHx8fDE3OTY0Nzk3MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "imageAlt": "aerial photo of body of water and buildings at daytime",
+  "imageCredit": "Grant Ritchie",
+  "imageCreditUrl": "https://unsplash.com/@grantritchie",
+  "imageSource": "unsplash",
+  "destination": "varazdin",
+  "destinationName": "Varaždin",
+  "region": "continental",
+  "theme": "weather-by-month",
+  "language": "en",
+  "generatedAt": "2026-12-06T14:21:27.972Z",
+  "lat": 46.3044,
+  "lng": 16.3378
+}

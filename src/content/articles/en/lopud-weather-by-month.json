@@ -1,0 +1,64 @@
+{
+  "title": "Lopud Weather by Month: 4 Myths About Sun, Rain and Sea",
+  "metaDescription": "Month-by-month Lopud weather: air temperatures, rainfall and Adriatic sea temperatures from January to December, and what the averages mean in practice.",
+  "slug": "lopud-weather-by-month",
+  "content": "## Myth 1: May is already swimming weather\n\nMay air feels pleasant, with daytime highs around 21°C. The sea is a different matter: it averages about 18°C, only 3–4°C above the winter low. Most people will manage a quick dip at Šunj beach and little more.\n\nThe water crosses 22°C in June and reaches 24°C in July. For comfortable swimming, plan on mid-June or later. April is 15–16°C and March about 14°C.\n\n## Myth 2: Summer on Lopud is bone dry\n\nJune is wetter than its reputation suggests. Averages run from 38 mm to about 74 mm depending on the dataset, spread over roughly 10 to 13 rain days. These are usually short showers, not washouts, but they do happen. Daytime highs are about 25°C and nights about 15°C.\n\nJuly is the driest month, at roughly 42 mm. August is similar at 24–60 mm and is the hottest month, with highs near 28°C. The sea peaks at about 25°C. Total rainfall for the whole year is roughly 830 mm.\n\n**Insider perspective:** Rain here usually arrives as sudden showers, often with a southerly wind (jugo). These can cancel the boat to Dubrovnik on a given afternoon even when the forecast looks fine.\n\n## Myth 3: The sea cools as soon as August ends\n\nThe sea lags behind the air. September averages 23–24°C in the water, with air highs near 23°C. That matches July's sea temperature. Rain begins to return: September gets about 54 mm over 10 days.\n\nOctober keeps the sea at about 21°C, but rainfall roughly doubles to 130–200 mm in some datasets. November brings the heaviest rain of the year, between 165 mm and 252 mm over about 13 days, with the sea at 17–18°C. December is about 16°C in the water.\n\nThe opinionated view: Lopud's October sea temperature looks inviting on paper, but the rainfall figure is the one to trust. Wet, grey days are far more likely than in September.\n\n## Myth 4: Mild winters mean beach weather\n\nLopud has no snow, but \"mild\" is relative. January highs are about 7–9°C and February around 9°C, with 14°C sea and 72–89 mm of rain in the wetter datasets, or up to 150 mm in others. March reaches about 12°C and April 16°C. These months suit walking the island's paths, not swimming.\n\n**Insider perspective:** Humidity and wind make the shoulder months feel cooler than the thermometer says. Layers matter more than sunscreen from November to March.\n\n## Month-by-Month Numbers to Keep in Mind\n\n- **Jan–Feb:** air 7–9°C, sea 14°C, wettest period after autumn\n- **Mar–Apr:** air 12–16°C, sea 14–16°C, about 66–68 mm rain per month\n- **May:** air about 21°C, sea about 18°C, about 51 mm\n- **Jun:** air about 25°C, sea about 22°C\n- **Jul–Aug:** air up to 28°C, sea 24–25°C, driest months\n- **Sep:** sea 23–24°C, about 54 mm\n- **Oct–Dec:** sea falls from 21°C to 16°C, rain climbs to its November peak\n\n## What to Check Before Packing for Lopud\n\nFocus on sea temperature and rainfall, not air temperature alone. Water is above 22°C only from June to September. Rain is heaviest from October to January. Between those two windows, bring a rain layer and a wetsuit-free expectation of short swims.",
+  "faq": [
+    {
+      "question": "But isn't the Adriatic warm enough for swimming by May?",
+      "answer": "Not for most people. May sea temperatures average about 18°C. The 22°C mark arrives in June, and 24–25°C in July and August."
+    },
+    {
+      "question": "Isn't Lopud's rainy season only in winter?",
+      "answer": "Rain peaks in autumn. November is the wettest month, with 165–252 mm depending on the dataset, and October and December are also wet. Winter months are wet too, but November leads."
+    },
+    {
+      "question": "Isn't August too hot to enjoy Lopud?",
+      "answer": "Highs average about 28°C, which is warm but not extreme. Sea breezes and 25°C water keep it comfortable. It is also one of the driest months, at 24–60 mm."
+    },
+    {
+      "question": "Does it ever snow on Lopud?",
+      "answer": "Snow is essentially absent in climate averages. Winter highs of 7–9°C bring rain, not snow, though the cold wind (bura) can make it feel colder."
+    }
+  ],
+  "quickAnswer": "Many visitors assume the Adriatic is warm all summer, starting in May, and that Lopud stays dry from spring to autumn. In practice the sea sits near 18°C in May, peaks at about 25°C in August, and stays around 21°C in October. November is the wettest month, with 165–250 mm of rain.",
+  "tableData": [
+    {
+      "name": "May is swimming season",
+      "price": "Sea is about 18°C, air about 21°C",
+      "rating": "Swim from mid-June (22°C) to October",
+      "distance": "Cold water makes May swims short"
+    },
+    {
+      "name": "Summer means no rain",
+      "price": "June gets 38–74 mm across datasets, over 10 rain days",
+      "rating": "July and August are the driest months",
+      "distance": "Pack a light rain layer for June"
+    },
+    {
+      "name": "September sea is cooling down",
+      "price": "Sea is 23–24°C, close to the July level",
+      "rating": "Use September for the warmest water after August",
+      "distance": "Sea holds heat longer than the air"
+    },
+    {
+      "name": "Winter is mild, so it's fine for beaches",
+      "price": "Sea is 14°C and air highs are 7–9°C in Jan–Feb",
+      "rating": "Treat winter as a walking season",
+      "distance": "Beach days are unrealistic from December to March"
+    }
+  ],
+  "imageUrl": "https://images.pexels.com/photos/30091814/pexels-photo-30091814.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "imageAlt": "Stunning aerial view of Lopud Island's coastline, showcasing the Adriatic Sea and lush landscape.",
+  "imageCredit": "Nikola Kojević",
+  "imageCreditUrl": "https://www.pexels.com/@nikola-kojevic-1608684723",
+  "imageSource": "pexels",
+  "destination": "lopud",
+  "destinationName": "Lopud",
+  "region": "dubrovnik",
+  "theme": "weather-by-month",
+  "language": "en",
+  "generatedAt": "2026-12-06T14:23:04.628Z",
+  "lat": 42.6892,
+  "lng": 17.9431
+}
