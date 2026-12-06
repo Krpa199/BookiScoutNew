@@ -1,8 +1,8 @@
 {
-  "title": "Brela Vodič za Proračun 2026: Velik Prihranek, Več Ogledov",
-  "metaDescription": "Osvojite Brelo z omejenim proračunom v letu 2026. Strokovni nasveti za poceni nastanitve, hrano, brezplačne dejavnosti in pameten prevoz za dostopno jadransko avanturo. Brez odvečnih besed.",
+  "title": "Brela Vodič za Proračun 2027: Velik Prihranek, Več Ogledov",
+  "metaDescription": "Osvojite Brelo z omejenim proračunom v letu 2027. Strokovni nasveti za poceni nastanitve, hrano, brezplačne dejavnosti in pameten prevoz za dostopno jadransko avanturo. Brez odvečnih besed.",
   "slug": "brela-budget",
-  "content": "## Prihranki pri Nastanitvi\n\n*   **Zasebni Apartmaji (Soba):** Izogibajte se hotelom. Rezervirajte zasebne sobe ali apartmaje neposredno pri lastnikih. Iščite napise 'Soba' ali uporabite lokalna spletna mesta za rezervacije. Bistveno ceneje kot mednarodne platforme.\n*   **Zgodnja/Pozna Rezervacija:** Najboljše ponudbe so maja ali konec septembra/začetek oktobra. Cene v glavni sezoni (julij/avgust) so astronomske. Običajno se ne splača zaradi višjih stroškov.\n\n## Nasveti za Hrano in Pijačo\n\n*   **Samostojno Kuhanje:** Kupujte živila v supermarketih Konzum ali Tommy. Pripravite si svoje plažne malice. Če jeste vsak obrok zunaj, vam proračun hitro poide.\n*   **Lokalne Pekarne:** Za zajtrk si privoščite svež kruh in pecivo. Poceni, okusno in nasitno.\n\n## Brezplačne Dejavnosti in Prevoz\n\n*   **Povsod Pěš:** Brela je kompaktna in jo je mogoče prehoditi. Izkoristite obalno promenado. Izogibajte se taksijem; so predragi. Lokalni avtobusi poceni povezujejo z Omišem ali Makarsko. Plaže so brezplačne in glavna atrakcija.",
+  "content": "## Prihranki pri Nastanitvi\n\n*   **Zasebni Apartmaji (Sobe):** Izogibajte se hotelom. Rezervirajte zasebne sobe ali apartmaje neposredno pri lastnikih. Iščite napise 'Sobe' ali uporabite lokalna spletna mesta za rezervacije. Bistveno ceneje kot mednarodne platforme.\n*   **Zgodnja/Pozna Rezervacija:** Najboljše ponudbe so maja ali konec septembra/začetek oktobra. Cene v glavni sezoni (julij/avgust) so astronomske. Običajno se ne splača zaradi višjih stroškov.\n\n## Nasveti za Hrano in Pijačo\n\n*   **Samostojno Kuhanje:** Kupujte živila v supermarketih Konzum ali Tommy. Pripravite si svoje plažne malice. Če jeste vsak obrok zunaj, vam proračun hitro poide.\n*   **Lokalne Pekarne:** Za zajtrk si privoščite svež kruh in pecivo. Poceni, okusno in nasitno.\n\n## Brezplačne Dejavnosti in Prevoz\n\n*   **Povsod Pěš:** Brela je kompaktna in jo je mogoče prehoditi. Izkoristite obalno promenado. Izogibajte se taksijem; so predragi. Lokalni avtobusi poceni povezujejo z Omišem ali Makarsko. Plaže so brezplačne in glavna atrakcija.",
   "faq": [
     {
       "question": "Je prehranjevanje v Breli drago?",
@@ -17,13 +17,13 @@
       "answer": "Maj ali konec septembra/začetek oktobra ponujata bistveno nižje cene nastanitev in manj gneče."
     }
   ],
-  "quickAnswer": "Brela v letu 2026 zahteva pametno načrtovanje. Rezervirajte neposredno zasebne apartmaje. Kuhajte si sami; obiščite lokalne supermarkete. Uporabite brezplačne plaže in sprehajalne poti. Izogibajte se taksijem in turističnim pastem v restavracijah. Potovanje v 'ramenskem' (medsezonskem) času prihrani precej denarja. Prioriteta naj bo izkušnja nad luksuzom.",
+  "quickAnswer": "Brela v letu 2027 zahteva pametno načrtovanje. Rezervirajte neposredno zasebne apartmaje. Kuhajte si sami; obiščite lokalne supermarkete. Uporabite brezplačne plaže in sprehajalne poti. Izogibajte se taksijem in turističnim pastem v restavracijah. Potovanje v 'ramenskem' (medsezonskem) času prihrani precej denarja. Prioriteta naj bo izkušnja nad luksuzom.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1474922651267-219b23864ae8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw0fHxDcm9hdGlhJTIwbWVkaXRlcnJhbmVhbiUyMGFyY2hpdGVjdHVyZXxlbnwwfDB8fHwxNzgxMzA2MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "white concrete domed tower near houses at daytime",
-  "imageCredit": "Jonathan Smith",
-  "imageCreditUrl": "https://unsplash.com/@jpsmithuga",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Brela_Strand.jpg/1280px-Brela_Strand.jpg",
+  "imageAlt": "Maestral beach in Brela with pine trees and clear sea",
+  "imageCredit": "Deeped Niclas &amp; Amanda Strandh from Borlänge, Sweden (CC BY 2.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Brela_Strand.jpg",
+  "imageSource": "wikimedia",
   "destination": "brela",
   "destinationName": "Brela",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "sl",
   "generatedAt": "2026-02-22T09:23:38.208Z",
   "lat": 43.3697,
-  "lng": 16.9306
+  "lng": 16.9306,
+  "updatedAt": "2026-12-06T10:45:39.309Z"
 }
