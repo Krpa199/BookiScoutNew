@@ -1,6 +1,6 @@
 {
-  "title": "Accessibilité en fauteuil roulant à Hvar et Guide de Mobilité 2026",
-  "metaDescription": "Vous naviguez à Hvar en fauteuil roulant ? Obtenez un guide précis et direct pour 2026. Découvrez les défis de la Vieille Ville, l'accès aux ferries, l'hébergement et des conseils de transport pour Hvar, Croatie.",
+  "title": "Accessibilité en fauteuil roulant à Hvar et Guide de Mobilité 2027",
+  "metaDescription": "Vous naviguez à Hvar en fauteuil roulant ? Obtenez un guide précis et direct pour 2027. Découvrez les défis de la Vieille Ville, l'accès aux ferries, l'hébergement et des conseils de transport pour Hvar, Croatie.",
   "slug": "hvar-wheelchair-access",
   "content": "La ville de Hvar offre une beauté splendide mais exige une planification minutieuse pour les utilisateurs de fauteuils roulants. Son infrastructure ancienne est intrinsèquement difficile.\n\n## Faits Clés sur la Mobilité\n*   **Centre de la Vieille Ville :** Extrêmement difficile. Les pavés, les pentes raides et l'abondance d'escaliers rendent la navigation indépendante presque impossible. Tenter de traverser la place principale et les ruelles de la Vieille Ville de Hvar en fauteuil roulant manuel est une bataille perdue. Les fauteuils motorisés auront également des difficultés.\n*   **Promenade de la Riva :** Majoritairement plate, lisse et praticable le long du front de mer. C'est l'espace public le plus accessible de Hvar.\n*   **Accès Ferry :** Les ferries Jadrolinija reliant Hvar à Split sont généralement accessibles. Les rampes d'embarquement sont standard, bien qu'une assistance puisse être nécessaire pour les pentes plus raides.\n*   **Hébergement :** Les hôtels véritablement accessibles sont rares. Réservez bien à l'avance et confirmez directement les caractéristiques d'accessibilité spécifiques telles que les douches à l'italienne et les portes larges. Ne vous fiez pas aux étiquettes génériques « accessible ».\n*   **Transport sur l'île :** Il est peu probable que les taxis locaux soient accessibles. Compter sur les taxis locaux pour un transport adapté est une erreur ; des services privés pré-arrangés sont non négociables pour des transferts fiables au-delà de la promenade immédiate. Envisagez de louer un scooter d'assistance si cela s'applique.\n\n## Plages\nLa plupart des plages n'offrent pas de rampes adéquates ou d'installations accessibles. Vérifiez les options comme Bonj 'les bains' qui propose parfois un meilleur accès, mais les normes peuvent varier selon la saison.",
   "faq": [
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Hvar présente des défis d'accessibilité importants en raison de ses rues pavées historiques, de ses nombreux escaliers et de son terrain vallonné. Bien que les promenades modernes et l'accès aux ferries soient corrects, explorer la Vieille Ville nécessite une planification sérieuse, une bonne force de traction ou une assistance. Ce n'est pas impossible, mais c'est certainement exigeant.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1757030477749-c0db2479c60a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHwxMHx8d2hlZWxjaGFpciUyMHVzZXIlMjB0cmF2ZWxpbmd8ZW58MHwwfHx8MTc3MTY3MTQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "People walking down a sunny city street.",
-  "imageCredit": "Nihar Reddy Jangam",
-  "imageCreditUrl": "https://unsplash.com/@niharjreddy",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Hvar_Town_-_Fortress_and_Town_main_square.jpg/1280px-Hvar_Town_-_Fortress_and_Town_main_square.jpg",
+  "imageAlt": "Main square and fortress above Hvar Town",
+  "imageCredit": "Shawabunga (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hvar_Town_-_Fortress_and_Town_main_square.jpg",
+  "imageSource": "wikimedia",
   "destination": "hvar",
   "destinationName": "Hvar",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "fr",
   "generatedAt": "2026-02-22T10:58:47.511Z",
   "lat": 43.1725,
-  "lng": 16.4411
+  "lng": 16.4411,
+  "updatedAt": "2026-12-07T11:58:02.974Z"
 }

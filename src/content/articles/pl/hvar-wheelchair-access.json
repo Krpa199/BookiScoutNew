@@ -1,6 +1,6 @@
 {
-  "title": "Przewodnik po dostępności dla wózków inwalidzkich na Hvarze 2026",
-  "metaDescription": "Poruszasz się na wózku po Hvarze? Zapoznaj się z konkretnym, pozbawionym zbędnych informacji przewodnikiem na rok 2026. Dowiedz się o wyzwaniach Starego Miasta, dostępie do promów, zakwaterowaniu i wskazówkach transportowych dla Hvaru, Chorwacja.",
+  "title": "Przewodnik po dostępności dla wózków inwalidzkich na Hvarze 2027",
+  "metaDescription": "Poruszasz się na wózku po Hvarze? Zapoznaj się z konkretnym, pozbawionym zbędnych informacji przewodnikiem na rok 2027. Dowiedz się o wyzwaniach Starego Miasta, dostępie do promów, zakwaterowaniu i wskazówkach transportowych dla Hvaru, Chorwacja.",
   "slug": "hvar-wheelchair-access",
   "content": "Miasto Hvar oferuje oszałamiające piękno, ale wymaga starannego planowania dla użytkowników wózków inwalidzkich. Jego starożytna infrastruktura jest z natury trudna do pokonania. \n\n## Kluczowe Informacje Dotyczące Mobilności\n*   **Rdzeń Starego Miasta:** Niezwykle trudny. Bruk, strome podjazdy i mnóstwo schodów sprawiają, że samodzielne poruszanie się jest prawie niemożliwe. Próba poruszania się po głównym placu i bocznych uliczkach Starego Miasta Hvar na wózku ręcznym to przegrana bitwa. Również skutery elektryczne mogą mieć z tym problem.\n*   **Promenada Riva:** W większości płaska, gładka i przejezdna wzdłuż nabrzeża. To najbardziej dostępna przestrzeń publiczna na Hvarze.\n*   **Dostęp do Promów:** Promy Jadrolinija łączące Hvar ze Splitem są generalnie dostępne. Platformy najazdowe są standardem, chociaż przy bardziej stromych podjazdach może być potrzebna pomoc.\n*   **Zakwaterowanie:** Naprawdę dostępne hotele są rzadkością. Rezerwuj z dużym wyprzedzeniem i bezpośrednio potwierdzaj konkretne udogodnienia, takie jak prysznice bez brodzika i szerokie drzwi. Nie polegaj na ogólnych oznaczeniach „dostępne”.\n*   **Transport na Wyspie:** Lokalna taksówka rzadko będzie dostosowana do potrzeb. Oparcie się na lokalnych taksówkach jako dostępnym transporcie to błąd; wcześniejsze rezerwacje prywatnych usług są absolutnie konieczne dla niezawodnych transferów poza bezpośrednią promenadę. Rozważ wypożyczenie skutera (jeśli to możliwe) dla dodatkowego wsparcia.\n\n## Plaże\nWiększość plaż nie ma odpowiednich podjazdów ani udogodnień dla osób z niepełnosprawnościami. Warto sprawdzić opcje takie jak Bonj 'les bains', która czasami oferuje lepszy dostęp, ale standardy mogą się różnić sezonowo.",
   "faq": [
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Hvar stwarza znaczne wyzwania w zakresie dostępności ze względu na historyczne brukowane ulice, liczne schody i pagórkowaty teren. Chociaż nowoczesne promenady i dostęp do promów są w porządku, zwiedzanie Starego Miasta wymaga poważnego planowania, dużej siły ramion lub pomocy. Nie jest to niemożliwe, ale z pewnością wymagające.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1757030477749-c0db2479c60a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHwxMHx8d2hlZWxjaGFpciUyMHVzZXIlMjB0cmF2ZWxpbmd8ZW58MHwwfHx8MTc3MTY3MTQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "People walking down a sunny city street.",
-  "imageCredit": "Nihar Reddy Jangam",
-  "imageCreditUrl": "https://unsplash.com/@niharjreddy",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Hvar_Town_-_Fortress_and_Town_main_square.jpg/1280px-Hvar_Town_-_Fortress_and_Town_main_square.jpg",
+  "imageAlt": "Main square and fortress above Hvar Town",
+  "imageCredit": "Shawabunga (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hvar_Town_-_Fortress_and_Town_main_square.jpg",
+  "imageSource": "wikimedia",
   "destination": "hvar",
   "destinationName": "Hvar",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "pl",
   "generatedAt": "2026-02-22T10:58:00.665Z",
   "lat": 43.1725,
-  "lng": 16.4411
+  "lng": 16.4411,
+  "updatedAt": "2026-12-07T11:58:02.974Z"
 }
