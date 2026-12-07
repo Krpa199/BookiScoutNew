@@ -1,8 +1,8 @@
 {
-  "title": "Hvar: Ocena prehodnosti peš in potovanja 2026",
-  "metaDescription": "Središče mesta Hvar ima odlično prehodnost za nujne potrebe. Raziščite Hvar peš leta 2026. Pridobite hitre nasvete za premikanje, prednosti in slabosti ter ključna območja.",
+  "title": "Hvar: Ocena prehodnosti peš in potovanja 2027",
+  "metaDescription": "Središče mesta Hvar ima odlično prehodnost za nujne potrebe. Raziščite Hvar peš leta 2027. Pridobite hitre nasvete za premikanje, prednosti in slabosti ter ključna območja.",
   "slug": "hvar-walkability",
-  "content": "## Hvar: Premikanje peš v letu 2026\n\nMesto Hvar je večinoma prijazno do pešcev. Pričakujte visoko oceno prehodnosti v njegovem osrednjem delu. Zunaj tega območja ocena strmo pade.\n\n*   Stari del mesta Hvar je večinoma namenjen samo pešcem. Premikanje po njem je edini način.\n*   Nosite udobno, robustno obutev. Kladnik in nakloni so pogosti. To je nujno.\n*   Dostop do plaž na Paklenih otokih zahteva taksije na vodi. Zanašanje izključno na hojo za oddaljene celine plaže je ena tistih stvari, ki zveni odlično, dokler ne poskusite; najem vozila ali taksiji so bistveni.\n*   Vzpon na Fortico (Španska trdnjava) je strm, a nujno potreben sprehod, ki ponuja neprekosljive razglede.\n*   Obalni sprehajališče neopazno povezuje pristanišče, glavni trg in nekatere bližnje točke za kopanje.\n\nBodite odločni. Če bivate v mestu Hvar in se osredotočate na njegovo bližnjo okolico, hoja zadošča. Za vse dlje pa načrtujte prevoz.",
+  "content": "## Hvar: Premikanje peš v letu 2027\n\nMesto Hvar je večinoma prijazno do pešcev. Pričakujte visoko oceno prehodnosti v njegovem osrednjem delu. Zunaj tega območja ocena strmo pade.\n\n*   Stari del mesta Hvar je večinoma namenjen samo pešcem. Premikanje po njem je edini način.\n*   Nosite udobno, robustno obutev. Kladnik in nakloni so pogosti. To je nujno.\n*   Dostop do plaž na Paklenih otokih zahteva taksije na vodi. Do oddaljenejših plaž na otoku ne pridete peš; najem vozila ali taksi je nujen.\n*   Vzpon na Fortico (Španska trdnjava) je strm, a nujno potreben sprehod, ki ponuja neprekosljive razglede.\n*   Obalni sprehajališče neopazno povezuje pristanišče, glavni trg in nekatere bližnje točke za kopanje.\n\nBodite odločni. Če bivate v mestu Hvar in se osredotočate na njegovo bližnjo okolico, hoja zadošča. Za vse dlje pa načrtujte prevoz.",
   "faq": [
     {
       "question": "Je mesto Hvar primerno za hojo?",
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Mesto Hvar se ponaša z odlično prehodnostjo za svoje osrednje zgodovinsko središče, pristanišče in glavna restavracijska območja. Prevladujejo peš cone. Vendar pa doseganje določenih zunanjih plaž ali raziskovanje notranjosti otoka skoraj vedno zahteva dodaten prevoz zaradi razdalje in zahtevnega terena.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1483652336121-476f6270c7d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw2fHxDcm9hdGlhJTIwbWVkaXRlcnJhbmVhbiUyMGFyY2hpdGVjdHVyZXxlbnwwfDB8fHwxNzgxMzA2MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "photo of gray concrete establishment near the body of water",
-  "imageCredit": "Hilthart Pedersen",
-  "imageCreditUrl": "https://unsplash.com/@h3p",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hvar_panorama_south.jpg/1280px-Hvar_panorama_south.jpg",
+  "imageAlt": "Hvar Town waterfront with the Spanish Fortress above",
+  "imageCredit": "Adbar (CC BY-SA 3.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hvar_panorama_south.jpg",
+  "imageSource": "wikimedia",
   "destination": "hvar",
   "destinationName": "Hvar",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "sl",
   "generatedAt": "2026-02-22T10:54:30.541Z",
   "lat": 43.1725,
-  "lng": 16.4411
+  "lng": 16.4411,
+  "updatedAt": "2026-12-07T00:29:35.373Z"
 }

@@ -1,8 +1,8 @@
 {
-  "title": "Hvar Sétálhatósági Mutatója és Gyalogos Közlekedés 2026",
-  "metaDescription": "Hvar város gyalogosan kiválóan bejárható az alapvető dolgokhoz. Fedezze fel Hvar-t gyalog 2026-ban. Gyors tippek a közlekedéshez, előnyök és hátrányok, valamint kulcsfontosságú területek.",
+  "title": "Hvar Sétálhatósági Mutatója és Gyalogos Közlekedés 2027",
+  "metaDescription": "Hvar város gyalogosan kiválóan bejárható az alapvető dolgokhoz. Fedezze fel Hvar-t gyalog 2027-ban. Gyors tippek a közlekedéshez, előnyök és hátrányok, valamint kulcsfontosságú területek.",
   "slug": "hvar-walkability",
-  "content": "## Hvar: Közlekedés Gyalog 2026-ban\n\nHvar város nagyrészt gyalogosbarát. A központi magjában magas sétálhatósági mutatóval számolhat. Ezen kívül a pontszám élesen csökken.\n\n*   Hvar Óvárosa nagyrészt csak gyalogosok számára van fenntartva. Itt a gyalogos közlekedés az egyetlen mód.\n*   Viseljen kényelmes, strapabíró lábbelit. A macskakövek és az emelkedők gyakoriak. Ez nem alku kérdése.\n*   A Pakleni-szigetek strandjainak eléréséhez vízitaxik szükségesek. Csak gyalogosan támaszkodni a távolabbi szárazföldi strandok esetében az egyik olyan dolog, ami jól hangzik, amíg meg nem próbálja; járműbérlés vagy taxik elengedhetetlenek.\n*   A Fortica (Spanyol Erőd) felé vezető emelkedő meredek, de létfontosságú séta, amely kivételes kilátást nyújt.\n*   A tengerparti sétány zökkenőmentesen köti össze a kikötőt, a főteret és néhány közelebbi úszóhelyet.\n\nLegyen döntésképes. Ha Hvar városában tartózkodik, és annak közvetlen környezetére koncentrál, a gyaloglás elegendő. Bármi távolabbi dologhoz tervezzen transzfert.",
+  "content": "## Hvar: Közlekedés Gyalog 2027-ban\n\nHvar város nagyrészt gyalogosbarát. A központi magjában magas sétálhatósági mutatóval számolhat. Ezen kívül a pontszám élesen csökken.\n\n*   Hvar Óvárosa nagyrészt csak gyalogosok számára van fenntartva. Itt a gyalogos közlekedés az egyetlen mód.\n*   Viseljen kényelmes, strapabíró lábbelit. A macskakövek és az emelkedők gyakoriak. Ez nem alku kérdése.\n*   A Pakleni-szigetek strandjainak eléréséhez vízitaxik szükségesek. A sziget távolabbi strandjaira gyalog nem lehet eljutni; bérelt jármű vagy taxi elengedhetetlen.\n*   A Fortica (Spanyol Erőd) felé vezető emelkedő meredek, de létfontosságú séta, amely kivételes kilátást nyújt.\n*   A tengerparti sétány zökkenőmentesen köti össze a kikötőt, a főteret és néhány közelebbi úszóhelyet.\n\nLegyen döntésképes. Ha Hvar városában tartózkodik, és annak közvetlen környezetére koncentrál, a gyaloglás elegendő. Bármi távolabbi dologhoz tervezzen transzfert.",
   "faq": [
     {
       "question": "Járható Hvar város gyalogosan?",
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Hvar város kiválóan járható gyalogosan a magját képező történelmi központ, a kikötő és a fő étkezési területek tekintetében. A gyalogos zónák dominálnak. Azonban a specifikus külső strandok elérése vagy a sziget belsejének felfedezése szinte mindig további szállítást igényel a távolság és a kihívást jelentő terep miatt.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1483652336121-476f6270c7d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw2fHxDcm9hdGlhJTIwbWVkaXRlcnJhbmVhbiUyMGFyY2hpdGVjdHVyZXxlbnwwfDB8fHwxNzgxMzA2MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "photo of gray concrete establishment near the body of water",
-  "imageCredit": "Hilthart Pedersen",
-  "imageCreditUrl": "https://unsplash.com/@h3p",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hvar_panorama_south.jpg/1280px-Hvar_panorama_south.jpg",
+  "imageAlt": "Hvar Town waterfront with the Spanish Fortress above",
+  "imageCredit": "Adbar (CC BY-SA 3.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hvar_panorama_south.jpg",
+  "imageSource": "wikimedia",
   "destination": "hvar",
   "destinationName": "Hvar",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "hu",
   "generatedAt": "2026-02-22T10:54:12.180Z",
   "lat": 43.1725,
-  "lng": 16.4411
+  "lng": 16.4411,
+  "updatedAt": "2026-12-07T00:29:35.373Z"
 }

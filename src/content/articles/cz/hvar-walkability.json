@@ -1,8 +1,8 @@
 {
-  "title": "Hvar: Hodnost a pohyb pěšky 2026",
-  "metaDescription": "Pěší dostupnost centra Hvaru je vynikající pro základní potřeby. Prozkoumejte Hvar pěšky v roce 2026. Získejte rychlé tipy pro pohyb, výhody a nevýhody a klíčové oblasti.",
+  "title": "Hvar: Hodnost a pohyb pěšky 2027",
+  "metaDescription": "Pěší dostupnost centra Hvaru je vynikající pro základní potřeby. Prozkoumejte Hvar pěšky v roce 2027. Získejte rychlé tipy pro pohyb, výhody a nevýhody a klíčové oblasti.",
   "slug": "hvar-walkability",
-  "content": "## Hvar: Pohyb pěšky v roce 2026\n\nCentrum města Hvar je z velké části přátelské k pěším. Očekávejte vysoké hodnocení pěší dostupnosti v jeho centrálním jádru. Mimo něj toto hodnocení prudce klesá.\n\n*   Staré město Hvaru je převážně pěší zóna. Pohyb v něm pěšky je jedinou možností.\n*   Noste pohodlnou, pevnou obuv. Dlážděné ulice a stoupání jsou běžné. Toto je nutnost.\n*   Přístup na pláže Paklených ostrovů vyžaduje vodní taxi. Spoléhat se pouze na chůzi pro vzdálenější pláže na pevnině je jedna z těch věcí, které znějí skvěle, dokud to nezkusíte; pronájem vozidla nebo taxi jsou nezbytné.\n*   Výstup k pevnosti Fortica (Španělská pevnost) je strmý, ale jde o zásadní pěší túru nabízející nesrovnatelné výhledy.\n*   Nábřežní promenáda plynule spojuje přístav, hlavní náměstí a některá bližší místa ke koupání.\n\nRozhodněte se. Pokud se ubytujete v Hvaru a zaměřujete se na jeho bezprostřední okolí, chůze stačí. Pro cokoli vzdálenějšího si naplánujte dopravu.",
+  "content": "## Hvar: Pohyb pěšky v roce 2027\n\nCentrum města Hvar je z velké části přátelské k pěším. Očekávejte vysoké hodnocení pěší dostupnosti v jeho centrálním jádru. Mimo něj toto hodnocení prudce klesá.\n\n*   Staré město Hvaru je převážně pěší zóna. Pohyb v něm pěšky je jedinou možností.\n*   Noste pohodlnou, pevnou obuv. Dlážděné ulice a stoupání jsou běžné. Toto je nutnost.\n*   Přístup na pláže Paklených ostrovů vyžaduje vodní taxi. Na vzdálenější pláže na ostrově pěšky nedojdete; nezbytné je vozidlo z půjčovny nebo taxi.\n*   Výstup k pevnosti Fortica (Španělská pevnost) je strmý, ale jde o zásadní pěší túru nabízející nesrovnatelné výhledy.\n*   Nábřežní promenáda plynule spojuje přístav, hlavní náměstí a některá bližší místa ke koupání.\n\nRozhodněte se. Pokud se ubytujete v Hvaru a zaměřujete se na jeho bezprostřední okolí, chůze stačí. Pro cokoli vzdálenějšího si naplánujte dopravu.",
   "faq": [
     {
       "question": "Je centrum Hvaru dobře schůdné pěšky?",
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Centrum města Hvar se pyšní vynikající pěší dostupností pro své jádro historického centra, přístav a hlavní stravovací oblasti. Pěší zóny převažují. Nicméně, dosažení specifických vnějších pláží nebo prozkoumání vnitrozemí ostrova téměř vždy vyžaduje další dopravu kvůli vzdálenosti a náročnému terénu.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1483652336121-476f6270c7d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw2fHxDcm9hdGlhJTIwbWVkaXRlcnJhbmVhbiUyMGFyY2hpdGVjdHVyZXxlbnwwfDB8fHwxNzgxMzA2MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "photo of gray concrete establishment near the body of water",
-  "imageCredit": "Hilthart Pedersen",
-  "imageCreditUrl": "https://unsplash.com/@h3p",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hvar_panorama_south.jpg/1280px-Hvar_panorama_south.jpg",
+  "imageAlt": "Hvar Town waterfront with the Spanish Fortress above",
+  "imageCredit": "Adbar (CC BY-SA 3.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hvar_panorama_south.jpg",
+  "imageSource": "wikimedia",
   "destination": "hvar",
   "destinationName": "Hvar",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "cz",
   "generatedAt": "2026-02-22T10:53:42.678Z",
   "lat": 43.1725,
-  "lng": 16.4411
+  "lng": 16.4411,
+  "updatedAt": "2026-12-07T00:29:35.373Z"
 }

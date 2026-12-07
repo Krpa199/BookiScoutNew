@@ -1,6 +1,6 @@
 {
-  "title": "Hvar Samostalno Putovanje & Sigurnosni Vodič 2026: Neovisni Istraživač",
-  "metaDescription": "Putujete sami na Hvar? Dobijte ključne savjete o sigurnosti, lokalne preporuke i kako samostalno istražiti dragulj hrvatskog otoka. Izravan, praktičan vodič za avanturiste na Hvaru 2026.",
+  "title": "Hvar Samostalno Putovanje & Sigurnosni Vodič 2027: Neovisni Istraživač",
+  "metaDescription": "Putujete sami na Hvar? Dobijte ključne savjete o sigurnosti, lokalne preporuke i kako samostalno istražiti dragulj hrvatskog otoka. Izravan, praktičan vodič za avanturiste na Hvaru 2027.",
   "slug": "hvar-solo-travel",
   "content": "## Ključne Sigurnosne Napomene za Samostalan Boravak na Hvaru\n\n*   **Noćni Život:** Party scena Hvara privlači džeparoše. Čuvajte vrijedne stvari. Nikada ne ostavljajte pića bez nadzora.\n*   **Prijevoz:** Taksisti često naplaćuju previše nakon mraka. Prethodno dogovorite cijenu ili koristite provjerene usluge. Hodajte samo dobro osvijetljenim i naseljenim rutama.\n*   **Smještaj:** Odaberite centralne, ugledne hostele ili hotele. Čitajte recenzije o sigurnosti. Zaključana vrata su obavezna.\n*   **Lokalne Interakcije:** Većina lokalnog stanovništva je susretljiva. Uljudno 'ne hvala' je dovoljno za uporne prodavače. Vjerujte svom instinktu.\n*   **Istraživanje Otoka:** Iznajmljujete li skuter? Nosite kacigu. Ceste su uske, vozači agresivni. Često je sigurnije koristiti trajekte ili autobuse za jednodnevne izlete. Iskreno, izbjegavanje noćnih šetnji izvan glavnog trga Hvar grada je samo zdravorazumsko ponašanje.",
   "faq": [
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Hvar je siguran za samostalne putnike, ali ključna je budnost. Držite se dobro osvijetljenih područja noću, pazite na unos alkohola i uvijek javite nekome svoje planove. Koristite pouzdan prijevoz. Vaša neovisnost ovdje napreduje zahvaljujući pametnim odlukama.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1762421721563-dfb91f2c23ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHwxMHx8Q3JvYXRpYSUyMGFkcmlhdGljJTIwY29hc3QlMjB0b3dufGVufDB8MHx8fDE3ODEzMDYyMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "People relaxing on a sunny beach with mountains behind.",
-  "imageCredit": "Laganini Croatia",
-  "imageCreditUrl": "https://unsplash.com/@laganini",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Houses_of_Hvar_Town_%285969971072%29.jpg/1280px-Houses_of_Hvar_Town_%285969971072%29.jpg",
+  "imageAlt": "Houses and waterfront of Hvar Town",
+  "imageCredit": "Alex Proimos from Sydney, Australia (CC BY 2.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Houses_of_Hvar_Town_(5969971072).jpg",
+  "imageSource": "wikimedia",
   "destination": "hvar",
   "destinationName": "Hvar",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "hr",
   "generatedAt": "2026-02-22T10:09:20.969Z",
   "lat": 43.1725,
-  "lng": 16.4411
+  "lng": 16.4411,
+  "updatedAt": "2026-12-07T00:29:35.373Z"
 }
