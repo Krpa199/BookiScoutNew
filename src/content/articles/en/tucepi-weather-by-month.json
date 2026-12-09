@@ -1,0 +1,94 @@
+{
+  "title": "Tučepi Weather by Month: Temperature, Rain, Sea 2027",
+  "metaDescription": "Month-by-month Tučepi weather for 2027: daytime highs, rainfall, and sea temperatures from January to December, plus wind notes and packing tips.",
+  "slug": "tucepi-weather-by-month",
+  "content": "## Tučepi Climate at a Glance\n\nTučepi sits on the Makarska Riviera, with the Biokovo mountain range rising directly behind the village. The climate is Mediterranean. Summers are hot and dry. Winters are mild and wet. Annual rainfall is high for the Adriatic, roughly 1,200–1,500 mm depending on the dataset, and most of it falls from October to March. Figures below are long-term averages. Individual years can differ by several degrees.\n\n## Tučepi Weather by Month\n\n### January and February\nJanuary is the coldest month, with highs around 11°C and nights near 3°C. The sea is about 14°C. Rain totals roughly 100–125 mm over 12–13 days. February is similar, with highs of 12–14°C and the sea at its coldest, about 13–14°C. Snow on the Biokovo summits is common. Snow in the village itself is rare.\n\n### March and April\nHighs rise from about 15–16°C in March to about 19°C in April. Sea temperatures stay at 14–15°C, which is too cold for most swimmers. Sunshine increases from about 5 to 7 hours a day. Rain remains frequent, with roughly 12–14 wet days a month.\n\n### May\nMay highs average about 23°C, and nights are around 12–15°C. The sea reaches about 18°C, which suits brief dips only. Rainfall drops to about 80 mm, mostly as short showers. Sunshine averages 9 hours a day.\n\n### June\nJune highs reach 28–29°C and the sea warms to 21–23°C, which is comfortable for swimming. Rainfall falls to about 55–60 mm. Daylight lasts more than 15 hours.\n\n### July and August\nThese are the hottest and driest months. Highs are 31–32°C, and heatwaves can push the temperature to 35–39°C. The record in recent years was 39°C in August 2017. July is the driest month, with about 32–37 mm of rain and only 4–9 wet days. The sea reaches 24–25°C in July and peaks at about 25°C in August, with warm spells up to 26–27°C. Late-summer thunderstorms are possible in August.\n\n### September\nSeptember highs are about 27°C and the sea stays at 23–24°C. It is the warmest sea month after August. Rain returns, with about 90–115 mm, often as short thunderstorms.\n\n### October\nHighs drop to about 22°C and the sea cools to about 20°C. October is one of the wetter months, with about 110–160 mm. Swimming is still possible on sunny days. Many seasonal businesses begin to close.\n\n### November and December\nNovember is the wettest month. Rainfall is about 180–240 mm in some datasets, with 9–13 rainy days. Highs are about 16–17°C. The sea is still about 18°C but feels cold in the wind. December highs are 12–13°C, the sea is about 16°C, and rain remains heavy.\n\n## Wind and Sea Conditions\n\nThe bura is a cold, dry wind from the northeast. It brings clear skies and choppy water, mainly from autumn to spring. The jugo is a warm southeasterly wind that brings cloud, rain, and rougher sea. In summer, an afternoon sea breeze (maestral) makes the heat easier to bear. Ferries to Sumartin on Brač run from Makarska, about 5 km north, and may be disrupted in strong winds.\n\n## Practical Tips by Season\n\n- **Winter (Dec–Feb):** Pack a waterproof jacket and warm layers. Indoor heating varies, so check it when booking.\n- **Spring (Mar–May):** Pack layers. Mornings are cool, and midday can reach 20°C or more.\n- **Summer (Jun–Aug):** Use SPF 50, a hat, and water shoes. The main beach is pebbly, and the stones are hot at midday.\n- **Autumn (Sep–Nov):** Bring a light rain jacket. Mornings on the promenade are mild until mid-October.\n\nSkip the Biokovo summit on summer afternoons. The village can be 32°C while the high ridge is 10–15°C cooler and often cloudy or windy, so conditions for views are better in the early morning. The mountain's weather is separate from the coast's, so check the forecast for both.\n\nWaterproof pouches for phones, plus a quick-dry towel, are worth carrying from September to November, when showers arrive without much warning.",
+  "faq": [
+    {
+      "question": "What is the hottest month in Tučepi?",
+      "answer": "July and August are the hottest, with average highs of about 31–32°C. Heatwaves can bring 35°C or more. Nights stay around 21°C."
+    },
+    {
+      "question": "When is the sea warmest in Tučepi?",
+      "answer": "August has the warmest sea, at an average of about 25°C, with some days reaching 26–27°C. July and September are close at 24°C. The sea is coldest in January and February, at about 13–14°C."
+    },
+    {
+      "question": "Which month has the most rain in Tučepi?",
+      "answer": "November is the wettest month. Datasets give about 180–240 mm over 9–13 rainy days. July is the driest, with about 32–37 mm."
+    },
+    {
+      "question": "Does it snow in Tučepi?",
+      "answer": "Snow in the village is rare and short-lived, averaging only a few centimeters a year. The Biokovo mountain behind it often has snow from December to March."
+    }
+  ],
+  "quickAnswer": "Tučepi has hot, dry summers and mild, wet winters. Daytime highs reach about 31–32°C in July and August and drop to about 11–12°C in January. The sea peaks near 25°C in August and falls to about 14°C in winter. July is the driest month, and November is the wettest.",
+  "tableData": [
+    {
+      "name": "January",
+      "price": "High 11°C / Low 3°C",
+      "rating": "Sea 14°C",
+      "distance": "Rain about 105–125 mm"
+    },
+    {
+      "name": "April",
+      "price": "High 19°C / Low 10°C",
+      "rating": "Sea 15°C",
+      "distance": "Rain about 80–125 mm"
+    },
+    {
+      "name": "May",
+      "price": "High 23°C / Low 15°C",
+      "rating": "Sea 18°C",
+      "distance": "Rain about 78–90 mm"
+    },
+    {
+      "name": "June",
+      "price": "High 28–29°C / Low 19°C",
+      "rating": "Sea 22–23°C",
+      "distance": "Rain about 55–60 mm"
+    },
+    {
+      "name": "July",
+      "price": "High 32°C / Low 21°C",
+      "rating": "Sea 24–25°C",
+      "distance": "Rain about 32–37 mm"
+    },
+    {
+      "name": "August",
+      "price": "High 32°C / Low 21°C",
+      "rating": "Sea 25°C",
+      "distance": "Rain about 45–70 mm"
+    },
+    {
+      "name": "September",
+      "price": "High 27°C / Low 17°C",
+      "rating": "Sea 24°C",
+      "distance": "Rain about 90–115 mm"
+    },
+    {
+      "name": "October",
+      "price": "High 22°C / Low 13°C",
+      "rating": "Sea 20°C",
+      "distance": "Rain about 110–160 mm"
+    },
+    {
+      "name": "November",
+      "price": "High 17°C / Low 9°C",
+      "rating": "Sea 18°C",
+      "distance": "Rain about 180–240 mm"
+    }
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1791748645106-77c02805ea31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw5fHxUdWNlcGklMjBvbGQlMjB0b3duJTIwY29hc3R8ZW58MHwwfHx8MTc5Njc3Njk5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "imageAlt": "A coastal town with colorful buildings along a stone seawall under a cloudy sky",
+  "imageCredit": "Maksim Shutov",
+  "imageCreditUrl": "https://unsplash.com/@maksimshutov",
+  "imageSource": "unsplash",
+  "destination": "tucepi",
+  "destinationName": "Tučepi",
+  "region": "split-dalmatia",
+  "theme": "weather-by-month",
+  "language": "en",
+  "generatedAt": "2026-12-09T00:43:15.276Z",
+  "lat": 43.2706,
+  "lng": 17.0539
+}
