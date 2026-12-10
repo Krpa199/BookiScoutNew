@@ -1,8 +1,8 @@
 {
-  "title": "Vis Ferry Guide 2026: Routes & Island Connections",
-  "metaDescription": "Navigate Vis, Croatia ferries and island hops for 2026. Essential direct info on routes, schedules, and connections from Split and other islands.",
+  "title": "Vis Ferry Guide 2027: Routes & Island Connections",
+  "metaDescription": "Navigate Vis, Croatia ferries and island hops for 2027. Essential direct info on routes, schedules, and connections from Split and other islands.",
   "slug": "vis-ferry-connections",
-  "content": "## Key Vis Ferry Routes\n\nVis relies primarily on Split for connectivity. This is non-negotiable.\n\n*   **Split to Vis Town (Car Ferry):** Jadrolinija operates this daily, year-round service. It's Vis's lifeline. Book vehicle spots well in advance, especially in peak season.\n*   **Split to Vis Town (Catamaran):** Passenger-only, faster. Operators like Krilo or Jadrolinija run these, often seasonally. Foot passengers only.\n\n## Navigating Island Hops\n\nExpect limited direct island connections; routing through Split is the norm. People assume seamless inter-island hops. In practice, this often causes frustrating delays and wasted travel time.\n\n*   **Vis to Hvar (Hvar Town):** Seasonal catamaran service exists. Check Krilo or Jadrolinija schedules for specific dates (typically May-October). It’s passenger-only.\n*   **Vis to Brač (Milna):** Also a seasonal, passenger-only catamaran connection. Less frequent than Hvar. Confirm availability.\n*   **No Direct Car Ferry to Other Islands from Vis:** All vehicle traffic from Vis to other islands must return to Split first. Plan accordingly.\n\n## Essential Tips for 2026\n\n*   Book all ferry and catamaran tickets online, especially for vehicles and during summer. Walk-up availability is rare. Jadrolinija and Krilo are key.\n*   Arrive at least 60 minutes early for car ferries, 30 minutes for catamarans. Ferries leave on time.",
+  "content": "## Key Vis Ferry Routes\n\nVis relies primarily on Split for connectivity. This is non-negotiable.\n\n*   **Split to Vis Town (Car Ferry):** Jadrolinija operates this daily, year-round service. It's Vis's lifeline. Book vehicle spots well in advance, especially in peak season.\n*   **Split to Vis Town (Catamaran):** Passenger-only, faster. Operators like Krilo or Jadrolinija run these, often seasonally. Foot passengers only.\n\n## Navigating Island Hops\n\nExpect limited direct island connections; routing through Split is the norm. People assume seamless inter-island hops. In practice, this often causes frustrating delays and wasted travel time.\n\n*   **Vis to Hvar (Hvar Town):** Seasonal catamaran service exists. Check Krilo or Jadrolinija schedules for specific dates (typically May-October). It’s passenger-only.\n*   **Vis to Brač (Milna):** Also a seasonal, passenger-only catamaran connection. Less frequent than Hvar. Confirm availability.\n*   **No Direct Car Ferry to Other Islands from Vis:** All vehicle traffic from Vis to other islands must return to Split first. Plan accordingly.\n\n## Essential Tips for 2027\n\n*   Book all ferry and catamaran tickets online, especially for vehicles and during summer. Walk-up availability is rare. Jadrolinija and Krilo are key.\n*   Arrive at least 60 minutes early for car ferries, 30 minutes for catamarans. Ferries leave on time.",
   "faq": [
     {
       "question": "Can I take my car to Vis from Hvar?",
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Vis's main ferry hub is Vis Town, directly connected to Split daily via car ferry. Seasonal catamarans link to Hvar and Brač. Direct island-to-island connections are sparse; typically, you route through Split for broader access. Plan meticulously.",
   "tableData": [],
-  "imageUrl": "https://images.unsplash.com/photo-1631991461342-e975d4d3d316?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Njg0MTh8MHwxfHNlYXJjaHw0fHxWaXMlMjBmZXJyeSUyMGNvbm5lY3Rpb25zfGVufDB8MHx8fDE3NzIwMTcxNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "imageAlt": "a large yellow and white ferry boat on a body of water",
-  "imageCredit": "Raimond Klavins",
-  "imageCreditUrl": "https://unsplash.com/@raimondklavins",
-  "imageSource": "unsplash",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Petar_Hektorovic_in_Vis%2C_2022.jpg/1280px-Petar_Hektorovic_in_Vis%2C_2022.jpg",
+  "imageAlt": "Jadrolinija car ferry Petar Hektorović arriving in Vis",
+  "imageCredit": "KC2001 (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Petar_Hektorovic_in_Vis,_2022.jpg",
+  "imageSource": "wikimedia",
   "destination": "vis",
   "destinationName": "Vis",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "en",
   "generatedAt": "2026-02-25T10:59:41.533Z",
   "lat": 43.0614,
-  "lng": 16.1836
+  "lng": 16.1836,
+  "updatedAt": "2026-12-10T17:10:01.396Z"
 }
