@@ -1,6 +1,6 @@
 {
-  "title": "Hodnocení pěší dostupnosti ostrova Vis 2026: Průvodce pro pěší turisty",
-  "metaDescription": "Je Vis schůdný pěšky? Získejte definitivní průvodce z roku 2026 pro pohyb po visu (Chorvatsko) pěšky. Rychlá fakta, základní tipy a co očekávat pro chodce.",
+  "title": "Hodnocení pěší dostupnosti ostrova Vis 2027: Průvodce pro pěší turisty",
+  "metaDescription": "Je Vis schůdný pěšky? Získejte definitivní průvodce z roku 2027 pro pohyb po visu (Chorvatsko) pěšky. Rychlá fakta, základní tipy a co očekávat pro chodce.",
   "slug": "vis-walkability",
   "content": "## Přehled pěší dostupnosti Visu\n\nOstrov Vis nabízí proměnlivou pěší dostupnost. Pochopte, kam vás vaše nohy zavedou.\n\n*   Město Vis (Luka a Kut) je kompaktní a velmi přátelské pro pěší. Počítejte s úzkými dlážděnými uličkami bez aut.\n*   Staré město a oblast přístavu v Komiži jsou také velmi dobře schůdné. Mějte na paměti některé strmé svahy.\n*   Cestování mezi osadami (např. z města Vis do Komiže, nebo na pláže jako Stiniva) pěšky není reálné. Silnice nemají chodníky a nejsou pro pěší vhodné. Věřte mi, chůze mezi městy si neužijete.\n*   Pro specifické trasy existují vyhrazené turistické stezky, ale ty se liší od městské pěší dostupnosti. Správná obuv je nezbytná.\n*   Pro prozkoumání celého ostrova je auto, skútr nebo loď nutností. Spoléhat se pouze na chůzi mimo bezprostřední centra měst je neefektivní a nebezpečné.",
   "faq": [
@@ -19,11 +19,11 @@
   ],
   "quickAnswer": "Jádro města Vis je vysoce schůdné pěšky. Komiža nabízí dobrou pěší dostupnost v rámci svého centra. Prozkoumávání širšího ostrova nebo cestování mezi osadami pěšky je však nepraktické a nedoporučuje se. Plánujte pouze pro specifické, vymezené pěší zóny.",
   "tableData": [],
-  "imageUrl": "https://images.pexels.com/photos/10048448/pexels-photo-10048448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "imageAlt": "Blurred cars speeding through a city intersection at night under stop lights.",
-  "imageCredit": "Pexels User",
-  "imageCreditUrl": "https://www.pexels.com/@pexels-user-127739213",
-  "imageSource": "pexels",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/J32_411_Vis-Stadt.jpg/1280px-J32_411_Vis-Stadt.jpg",
+  "imageAlt": "Waterfront street in Vis Town, Croatia",
+  "imageCredit": "Falk2 (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:J32_411_Vis-Stadt.jpg",
+  "imageSource": "wikimedia",
   "destination": "vis",
   "destinationName": "Vis",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "cz",
   "generatedAt": "2026-02-25T10:42:53.415Z",
   "lat": 43.0614,
-  "lng": 16.1836
+  "lng": 16.1836,
+  "updatedAt": "2026-12-10T07:47:25.748Z"
 }
