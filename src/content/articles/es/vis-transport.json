@@ -1,8 +1,8 @@
 {
-  "title": "Guía de Transporte en Vis 2026: Cómo Moverse por la Joya de Croacia",
-  "metaDescription": "¿Planeando moverse por Vis, Croacia en 2026? Esta guía elimina el ruido. Descubre alquileres de coches, scooters, taxis y ferris para viajar eficientemente por la isla. Muévete por Vis como un local.",
+  "title": "Guía de Transporte en Vis 2027: Cómo Moverse por la Joya de Croacia",
+  "metaDescription": "¿Planeando moverse por Vis, Croacia en 2027? Esta guía elimina el ruido. Descubre alquileres de coches, scooters, taxis y ferris para viajar eficientemente por la isla. Muévete por Vis como un local.",
   "slug": "vis-transport",
-  "content": "Vis no se trata de viajes complicados. Se trata de conseguir el vehículo adecuado.\n\n## Alquiler de Coches y Scooters\n*   **Alquiler de Coche:** Esencial para una exploración completa de la isla. Reserva con mucha antelación para la temporada alta, ya que la disponibilidad es limitada. Las carreteras son estrechas pero transitables.\n*   **Alquiler de Scooter:** Excelente para viajar con agilidad y aparcar fácilmente. Opta por uno de 125cc o superior para afrontar las colinas de la isla con eficiencia.\n\n## Taxis y Traslados\n*   **Taxis:** Se utilizan principalmente para traslados desde el puerto o rutas específicas entre los pueblos principales. Son caros para hacer recorridos turísticos extensos. Siempre hay que concertarlos con antelación, especialmente en temporada alta.\n\n## Transporte Público\nNo creas a quien diga que el transporte público es fiable aquí; no lo es. El servicio de autobús local es extremadamente limitado e infrecuente. No cuentes con él para hacer turismo.\n\n## Viaje Interinsular y Llegada\n*   **Ferris/Catamaranes:** Tu principal conexión con Split. El ferry de coches llega a Vis Town. El catamarán solo para pasajeros va a Vis Town, y algunos a Komiža. Consulta los horarios; cambian según la temporada.\n",
+  "content": "Vis no se trata de viajes complicados. Se trata de conseguir el vehículo adecuado.\n\n## Alquiler de Coches y Scooters\n*   **Alquiler de Coche:** Esencial para una exploración completa de la isla. Reserva con mucha antelación para la temporada alta, ya que la disponibilidad es limitada. Las carreteras son estrechas pero transitables.\n*   **Alquiler de Scooter:** Excelente para viajar con agilidad y aparcar fácilmente. Opta por uno de 125cc o superior para afrontar las colinas de la isla con eficiencia.\n\n## Taxis y Traslados\n*   **Taxis:** Se utilizan principalmente para traslados desde el puerto o rutas específicas entre los pueblos principales. Son caros para hacer recorridos turísticos extensos. Siempre hay que concertarlos con antelación, especialmente en temporada alta.\n\n## Transporte Público\nNo creas a quien diga que el transporte público es fiable aquí; no lo es. El servicio de autobús local es extremadamente limitado e infrecuente. No cuentes con él para hacer turismo.\n\n## Viaje Interinsular y Llegada\n*   **Ferris/Catamaranes:** Tu principal conexión con Split. El ferry de coches llega a Vis Town. El catamarán solo para pasajeros va a Vis Town. Consulta los horarios; cambian según la temporada.\n",
   "faq": [
     {
       "question": "¿Necesito un coche en Vis?",
@@ -17,13 +17,13 @@
       "answer": "No, Vis no tiene aeropuerto. Vuela a Split (SPU) y luego toma un ferry o catamarán directo desde el puerto de Split a Vis."
     }
   ],
-  "quickAnswer": "Moverse por Vis, Croacia (2026) requiere un coche o scooter de alquiler para una exploración auténtica. El transporte público es mínimo. Los taxis son una opción para trayectos cortos. Los ferris conectan la isla con el continente. Reserva los alquileres con antelación, especialmente en temporada alta.",
+  "quickAnswer": "Moverse por Vis, Croacia (2027) requiere un coche o scooter de alquiler para una exploración auténtica. El transporte público es mínimo. Los taxis son una opción para trayectos cortos. Los ferris conectan la isla con el continente. Reserva los alquileres con antelación, especialmente en temporada alta.",
   "tableData": [],
-  "imageUrl": "https://images.pexels.com/photos/6159078/pexels-photo-6159078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "imageAlt": "An array of fresh seafood including fish in colorful crates at a market in Israel.",
-  "imageCredit": "Karolína Balogová",
-  "imageCreditUrl": "https://www.pexels.com/@karolina-balogova-905977",
-  "imageSource": "pexels",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Komi%C5%BEa_Island_Vis.jpg/1280px-Komi%C5%BEa_Island_Vis.jpg",
+  "imageAlt": "Komiža bay on the island of Vis, Croatia",
+  "imageCredit": "ModriDirkac (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Komi%C5%BEa_Island_Vis.jpg",
+  "imageSource": "wikimedia",
   "destination": "vis",
   "destinationName": "Vis",
   "region": "split-dalmatia",
@@ -31,5 +31,6 @@
   "language": "es",
   "generatedAt": "2026-02-26T09:50:30.651Z",
   "lat": 43.0614,
-  "lng": 16.1836
+  "lng": 16.1836,
+  "updatedAt": "2026-12-11T09:20:53.429Z"
 }
