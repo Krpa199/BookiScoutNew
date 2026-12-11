@@ -1,0 +1,85 @@
+name: Site Uptime
+
+# Every 15 minutes: is https://bookiscout.com up for a real visitor?
+# On 2026-12-10 the site was down for 33 hours without anyone noticing
+# (Caddy stopped after an out-of-memory crash; the Cloudflare maintenance
+# worker served a 503 page the whole time).
+#
+# If the site does not return 200:
+#   1. SSH to Hetzner and start any stopped container (caddy / bookiscout),
+#      unless a deploy is running (it holds /opt/bookiscout/deploy.lock).
+#   2. Check again.
+#   3. FAIL the run, even when step 1 fixed it, so GitHub emails the owner
+#      and the outage is never silent.
+# GitHub's scheduler can delay or skip runs; the external monitor
+# (UptimeRobot, alerts to bookiscout@gmail.com) is the primary alarm.
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: site-uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check public site
+        id: probe
+        run: |
+          check() {
+            for i in 1 2 3; do
+              ALL_OK=1
+              for path in / /guides/split-vs-zadar; do
+                CODE=$(curl -s -o /dev/null -w '%{http_code}' -m 25 "https://bookiscout.com$path" || echo 000)
+                echo "Attempt $i: $path → $CODE"
+                [ "$CODE" = "200" ] || ALL_OK=0
+              done
+              [ "$ALL_OK" = "1" ] && return 0
+              sleep 20
+            done
+            return 1
+          }
+          if check; then
+            echo "down=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "down=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Try to self-heal on Hetzner
+        if: steps.probe.outputs.down == 'true'
+        continue-on-error: true
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.DROPLET_HOST }}
+          username: deploy
+          key: ${{ secrets.DROPLET_SSH_KEY }}
+          command_timeout: 5m
+          script: |
+            echo "Containers:"; docker ps -a --format '{{.Names}} | {{.Status}}'
+            free -m; df -h / | tail -1
+            exec 9>/opt/bookiscout/deploy.lock
+            if ! flock -n 9; then
+              echo "A deploy is running — not touching containers"
+              exit 0
+            fi
+            cd /opt/bookiscout
+            docker compose --env-file .env.production up -d --no-build --no-recreate
+            sleep 15
+            docker ps -a --format '{{.Names}} | {{.Status}}'
+
+      - name: Alert
+        if: steps.probe.outputs.down == 'true'
+        run: |
+          sleep 20
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' -m 25 https://bookiscout.com/ || echo 000)
+          if [ "$CODE" = "200" ]; then
+            echo "::error::bookiscout.com was DOWN; self-heal started the containers and it is back (200). Check the server logs for the cause."
+          else
+            echo "::error::bookiscout.com is DOWN (status $CODE) and self-heal did not fix it. Check Hetzner (invoice, server status) and Cloudflare."
+          fi
+          exit 1

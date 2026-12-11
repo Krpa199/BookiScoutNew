@@ -25,11 +25,15 @@ on:
         type: boolean
         default: false
 
-# Cancel in-progress deploys when a new commit lands —
-# saves time on the daily cron when articles trickle in.
+# Queue deploys, never cancel a running one. Cancelling only stops the GitHub
+# job: the build on the server keeps running, so the next deploy started a
+# SECOND build in parallel. On 2026-12-10 that ran the 4 GB server out of
+# memory, the OOM killer took down dockerd and Caddy stayed down for 33 hours.
+# GitHub keeps at most one pending run, so a burst of commits still means one
+# extra deploy at most. The server-side flock below is a second guard.
 concurrency:
   group: deploy-hetzner-production
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -52,6 +56,15 @@ jobs:
           envs: CLEAN_BUILD
           script: |
             set -euo pipefail
+
+            # Only one build at a time on the server (see concurrency note above).
+            # A build left over from a cancelled/timed-out job holds this lock.
+            exec 9>/opt/bookiscout/deploy.lock
+            if ! flock -n 9; then
+              echo "🔒 Another deploy is still building on the server — waiting for it..."
+              flock -w 5400 9
+            fi
+
             cd /opt/bookiscout/repo
 
             echo "════════════════════════════════════════"
@@ -82,6 +95,10 @@ jobs:
             # Switch the production compose to the freshly-built local image
             cd /opt/bookiscout
             docker compose --env-file .env.production up -d --no-deps bookiscout
+            # Make sure Caddy (ports 80/443) is running too. --no-recreate: a
+            # running Caddy is left alone, a stopped one is started. Before this,
+            # deploys only touched bookiscout and a stopped Caddy stayed stopped.
+            docker compose --env-file .env.production up -d --no-deps --no-recreate caddy
 
             echo ""
             echo "════════════════════════════════════════"
@@ -109,6 +126,19 @@ jobs:
             echo "=== Last 50 log lines ==="
             docker logs --tail=50 bookiscout
             exit 1
+
+      # The container healthcheck only proves Next.js answers inside the server.
+      # Check the real public site, through Cloudflare and Caddy, like a visitor.
+      - name: Verify public site
+        run: |
+          for i in 1 2 3 4 5 6; do
+            CODE=$(curl -s -o /dev/null -w '%{http_code}' -m 20 https://bookiscout.com/ || echo 000)
+            echo "Attempt $i: https://bookiscout.com/ → $CODE"
+            [ "$CODE" = "200" ] && exit 0
+            sleep 10
+          done
+          echo "::error::Deploy finished but https://bookiscout.com/ does not return 200"
+          exit 1
 
       # Tell Bing (→ ChatGPT search, Copilot) about guides changed since the last
       # SUCCESSFUL deploy. Diffing against the last success, not the previous
