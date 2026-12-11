@@ -106,7 +106,23 @@ jobs:
             echo "════════════════════════════════════════"
             for i in 1 2 3 4 5 6 7 8 9 10; do
               if docker inspect --format='{{.State.Health.Status}}' bookiscout 2>/dev/null | grep -q healthy; then
-                echo "✅ Deploy successful — container healthy"
+                echo "✅ Container healthy"
+                # The container healthcheck only proves Next.js answers. Check
+                # the site through Caddy (HTTPS, 443) like a visitor would.
+                # Done on the server: Cloudflare answers GitHub runners with 403.
+                SITE_OK=0
+                for j in 1 2 3 4 5 6; do
+                  CODE=$(curl -s -o /dev/null -w '%{http_code}' -m 20 --resolve bookiscout.com:443:127.0.0.1 https://bookiscout.com/ || echo 000)
+                  echo "Site via Caddy, attempt $j: $CODE"
+                  if [ "$CODE" = "200" ]; then SITE_OK=1; break; fi
+                  sleep 10
+                done
+                if [ "$SITE_OK" != "1" ]; then
+                  echo "❌ Container is healthy but https://bookiscout.com/ through Caddy does not return 200"
+                  docker ps -a --format '{{.Names}} | {{.Status}}'
+                  exit 1
+                fi
+                echo "✅ Deploy successful — site returns 200 through Caddy"
                 echo ""
                 echo "Active image: $(docker inspect --format='{{.Config.Image}}' bookiscout)"
                 echo "Container uptime: $(docker inspect --format='{{.State.StartedAt}}' bookiscout)"
@@ -126,19 +142,6 @@ jobs:
             echo "=== Last 50 log lines ==="
             docker logs --tail=50 bookiscout
             exit 1
-
-      # The container healthcheck only proves Next.js answers inside the server.
-      # Check the real public site, through Cloudflare and Caddy, like a visitor.
-      - name: Verify public site
-        run: |
-          for i in 1 2 3 4 5 6; do
-            CODE=$(curl -s -o /dev/null -w '%{http_code}' -m 20 https://bookiscout.com/ || echo 000)
-            echo "Attempt $i: https://bookiscout.com/ → $CODE"
-            [ "$CODE" = "200" ] && exit 0
-            sleep 10
-          done
-          echo "::error::Deploy finished but https://bookiscout.com/ does not return 200"
-          exit 1
 
       # Tell Bing (→ ChatGPT search, Copilot) about guides changed since the last
       # SUCCESSFUL deploy. Diffing against the last success, not the previous
