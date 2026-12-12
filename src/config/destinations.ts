@@ -332,6 +332,10 @@ export type Theme = typeof ALL_THEMES[number];
 // Top destinations for comparisons
 export const TOP_DESTINATIONS = ['split', 'dubrovnik', 'zadar', 'rovinj', 'porec', 'zagreb'] as const;
 
+// Every destination except the listed ones (used by THEME_DESTINATIONS below).
+const allExcept = (skip: readonly string[]): string[] =>
+  DESTINATIONS.map(d => d.slug).filter(slug => !skip.includes(slug));
+
 // Themes that only make sense for certain destinations. Any theme not listed
 // here applies everywhere.
 export const THEME_DESTINATIONS: Partial<Record<Theme, readonly string[]>> = {
@@ -378,6 +382,21 @@ export const THEME_DESTINATIONS: Partial<Record<Theme, readonly string[]>> = {
   'vs-krka': ['plitvice'],
   'vs-porec': ['novigrad', 'umag'],
   'vs-pula': ['rijeka', 'medulin'],
+  // 2026-12-12 (tiers 5–6). Only these destinations get NEW articles; the
+  // lists only steer the generator, existing articles are never affected.
+  // Uninhabited parks (Kornati, Brijuni, Paklenica) have no food/cafe scene.
+  'local-food': allExcept(['kornati', 'brijuni', 'paklenica']),
+  // Places with real history to tell; resort-only villages and parks skipped.
+  'history-and-culture': allExcept([
+    'medulin', 'rabac', 'novi-vinodolski', 'baska-voda', 'tucepi', 'podgora', 'supetar',
+    'jelsa', 'orebic', 'slano', 'lopud', 'fazana', 'plitvice', 'krka', 'kornati', 'paklenica',
+  ]),
+  // GSC: "is <city> safe for solo female travellers" ranks pos 5–8 for
+  // Dubrovnik, Zadar, Zagreb and Split without a dedicated page. Big cities only.
+  'safety-for-women': [
+    'dubrovnik', 'split', 'zadar', 'zagreb', 'pula', 'rijeka', 'sibenik', 'hvar',
+    'rovinj', 'makarska',
+  ],
 };
 
 // What the daily generator writes. The site's goal is trip PLANNERS, so only
@@ -412,6 +431,17 @@ export const GENERATION_TIERS: readonly (readonly Theme[])[] = [
     'off-season', 'peak-season', 'weather-by-month',
     'sailing', 'hiking', 'food-and-wine', 'camping-and-glamping', 'snorkeling-and-diving',
   ],
+  // 2026-12-12: tiers 1–4 drained. Search Console (Sep–Dec 2026) for the 25
+  // destinations added later: local-food pages rank pos ~9 (CTR 2%), "is
+  // <city> safe for solo female travellers" already ranks pos 5–8 without a
+  // dedicated page, history-and-culture pos ~16.
+  // Mario chose "fewer but better" (2026-12-12): only themes with evidence,
+  // 10 articles/day. The never-generated MODERN_PRACTICAL themes (scams,
+  // rainy-day, etiquette, EV, connectivity, remote-work cafes) were left out:
+  // GSC shows almost no demand ("scam": 22 impressions in 16 months) and
+  // crawled-not-indexed was rising (325 → 3,022), so thin pages would hurt.
+  // When this tier is drained the generator stops instead of writing filler.
+  ['local-food', 'safety-for-women', 'history-and-culture'],
 ];
 
 export function isThemeAvailableFor(destinationSlug: string, theme: Theme): boolean {

@@ -23,5 +23,6 @@ jobs:
       - run: npm ci || (sleep 30 && npm ci)
       - name: Count queued topics
         env:
-          TOPIC_ALERT_MIN: '100'
+          TOPIC_ALERT_MIN: '20'
+          ARTICLES_PER_RUN: '10'
         run: npx tsx scripts/check-topic-queue.ts

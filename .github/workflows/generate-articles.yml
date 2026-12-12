@@ -14,9 +14,9 @@ on:
   workflow_dispatch: # Allow manual trigger
     inputs:
       articles_count:
-        description: 'Number of articles to generate per run (default 20 — steady daily cadence)'
+        description: 'Number of articles to generate per run (default 10 — fewer but better, 2026-12-12)'
         required: false
-        default: '20'
+        default: '10'
         type: string
       force_run:
         description: 'Force run even if already ran today (WARNING: may exceed free tier!)'
@@ -49,7 +49,7 @@ env:
   PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
   # 20 articles per run = steady daily cadence (~7 per key × 3 keys, well under free tier limit).
   # Lower burst = better Googlebot crawl rhythm than 50-then-pause pattern.
-  ARTICLES_PER_RUN: ${{ github.event.inputs.articles_count || '20' }}
+  ARTICLES_PER_RUN: ${{ github.event.inputs.articles_count || '10' }}
   # Web-search grounding ON for generation. Applies ONLY to English generation of
   # fact-sensitive themes (GROUNDING_THEMES: prices, schedules, entry rules — ~33% of
   # themes). Stable topics (history, beaches) skip it. Billed ~$0.035/grounded call.
