@@ -3145,12 +3145,22 @@
     "samobor-hiking",
     "lopud-peak-season",
     "samobor-off-season",
-    "labin-off-season"
+    "labin-off-season",
+    "karlovac-food-and-wine",
+    "nin-camping-and-glamping",
+    "motovun-food-and-wine",
+    "nin-hiking",
+    "medulin-sailing",
+    "varazdin-peak-season",
+    "nin-peak-season",
+    "orebic-camping-and-glamping",
+    "lopud-snorkeling-and-diving",
+    "split-safety-for-women"
   ],
-  "lastRun": "2026-12-12T01:30:42.411Z",
-  "totalArticles": 90241,
+  "lastRun": "2026-12-13T02:42:02.778Z",
+  "totalArticles": 90251,
   "lastSessionStats": {
-    "articlesGenerated": 20,
+    "articlesGenerated": 10,
     "translationsGenerated": 0
   }
 }
