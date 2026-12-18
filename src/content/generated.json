@@ -3195,12 +3195,18 @@
     "slano-local-food",
     "stari-grad-history-and-culture",
     "samobor-local-food",
-    "lopud-local-food"
+    "lopud-local-food",
+    "groznjan-history-and-culture",
+    "varazdin-history-and-culture",
+    "osijek-history-and-culture",
+    "lovran-history-and-culture",
+    "cres-local-food",
+    "motovun-history-and-culture"
   ],
-  "lastRun": "2026-12-17T11:39:30.588Z",
-  "totalArticles": 90291,
+  "lastRun": "2026-12-18T11:06:35.592Z",
+  "totalArticles": 90297,
   "lastSessionStats": {
-    "articlesGenerated": 10,
+    "articlesGenerated": 6,
     "translationsGenerated": 0
   }
 }
