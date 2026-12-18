@@ -22,7 +22,7 @@
     },
     {
       "question": "How many days are needed to see Osijek's history and culture?",
-      "answer": "One full day covers Tvrđa, one museum, the co-cathedral and the riverfront on foot. A second day allows more time in the museums, a theatre evening and the zoo across the Drava."
+      "answer": "One full day covers Tvrđa, one museum, the co-cathedral and the riverfront on foot. A second day allows more time in the museums, a theatre evening and the zoo."
     },
     {
       "question": "What is the best time to visit Osijek for culture?",
@@ -59,14 +59,14 @@
       "name": "Osijek Zoo (Drava riverside)",
       "price": "€6 adults",
       "rating": "–",
-      "distance": "Across the Drava from Tvrđa via the pedestrian bridge"
+      "distance": "On the Drava riverside, a short ride from Tvrđa"
     }
   ],
-  "imageUrl": "https://images.pexels.com/photos/1550378/pexels-photo-1550378.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "imageAlt": "A charming view of a European cathedral with a dramatic sky at sunset, reflecting architectural elegance.",
-  "imageCredit": "SevenStorm JUHASZIMRUS",
-  "imageCreditUrl": "https://www.pexels.com/@sevenstormphotography",
-  "imageSource": "pexels",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Osijek_from_Pje%C5%A1a%C4%8Dki_most%2C_Osijek%2C_2025_%281%29.jpg/1280px-Osijek_from_Pje%C5%A1a%C4%8Dki_most%2C_Osijek%2C_2025_%281%29.jpg",
+  "imageAlt": "Osijek riverfront on the Drava seen from the pedestrian bridge, with the co-cathedral spire",
+  "imageCredit": "Antimuonium (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Osijek_from_Pje%C5%A1a%C4%8Dki_most,_Osijek,_2025_(1).jpg",
+  "imageSource": "wikimedia",
   "destination": "osijek",
   "destinationName": "Osijek",
   "region": "continental",
