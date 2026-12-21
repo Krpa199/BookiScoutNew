@@ -3,7 +3,8 @@ import { DESTINATIONS } from '@/config/destinations';
 import { locales, defaultLocale } from '@/i18n/config';
 import fs from 'fs';
 import path from 'path';
-import { SITE_URL as BASE_URL, hreflangLanguages } from '@/lib/urls';
+import { SITE_URL as BASE_URL, hreflangLanguages, localizedUrl } from '@/lib/urls';
+import { indexableGuideLocales } from '@/lib/noindex-guides';
 
 // hreflang alternates (language-only codes, cs not cz, x-default → English)
 function createAlternates(basePath: string, available?: readonly string[]): Record<string, string> {
@@ -196,14 +197,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ============================================
   // INDIVIDUAL GUIDES - All languages
   // ============================================
+  // Noindexed versions (src/config/noindex-guides.json) are left out; a guide
+  // with no indexed version at all gets no entry.
   for (const slug of guideSlugs) {
+    const indexed = indexableGuideLocales(slug, guideLocales.get(slug) ?? []);
+    if (indexed.length === 0) continue;
+    const mainLocale = indexed.includes(defaultLocale) ? defaultLocale : indexed[0];
     entries.push({
-      url: `${BASE_URL}/guides/${slug}`,
+      url: localizedUrl(mainLocale, `/guides/${slug}`),
       lastModified: guideDates.get(slug),
       changeFrequency: 'weekly',
       priority: 0.8,
       alternates: {
-        languages: createAlternates(`/guides/${slug}`, guideLocales.get(slug)),
+        languages: createAlternates(`/guides/${slug}`, indexed),
       },
     });
   }

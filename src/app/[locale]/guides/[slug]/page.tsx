@@ -4,6 +4,7 @@ import { localizedUrl, localeAlternates } from '@/lib/urls';
 import { DESTINATIONS } from '@/config/destinations';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { REMOVED_GUIDES } from '@/config/removed-guides';
+import { isNoindexGuide, indexableGuideLocales } from '@/lib/noindex-guides';
 import { defaultLocale } from '@/i18n/config';
 import fs from 'fs';
 import path from 'path';
@@ -323,6 +324,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const available = locales.filter(loc =>
     fs.existsSync(path.join(process.cwd(), 'src', 'content', 'articles', loc, `${slug}.json`))
   );
+  const noindex = isNoindexGuide(locale, slug);
+  // hreflang lists only indexed versions; a noindexed page gets no hreflang at all
+  const hreflangLocales = noindex ? [] : indexableGuideLocales(slug, available);
 
   return {
     title: article.title,
@@ -336,7 +340,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: article.imageUrl ? [{ url: article.imageUrl, alt: article.imageAlt || article.title }] : undefined,
       locale,
     },
-    alternates: localeAlternates(locale, `/guides/${slug}`, available),
+    alternates: localeAlternates(locale, `/guides/${slug}`, hreflangLocales),
+    ...(noindex && {
+      robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+    }),
   };
 }
 

@@ -40,8 +40,17 @@ function main() {
   GENERATION_TIERS.forEach((tier, i) => tier.forEach(t => { if (!themeRank.has(t)) themeRank.set(t, i + 1); }));
   const cutoff = Date.now() - RECENT_DAYS * 86400e3;
 
+  // Skip guides with no indexed version left (src/config/noindex-guides.json):
+  // reviewing pages Google never sees costs money for nothing.
+  const noindexJson = path.join(process.cwd(), 'src', 'config', 'noindex-guides.json');
+  const noindexPages: Record<string, string[]> = fs.existsSync(noindexJson) ? JSON.parse(fs.readFileSync(noindexJson, 'utf8')).pages : {};
+  const noindexCount = new Map<string, number>();
+  for (const slugs of Object.values(noindexPages)) for (const s of slugs) noindexCount.set(s, (noindexCount.get(s) ?? 0) + 1);
+  const localeCount = (slug: string) => fs.readdirSync(path.dirname(EN)).filter(l => fs.existsSync(path.join(path.dirname(EN), l, `${slug}.json`))).length;
+  const fullyNoindexed = (slug: string) => (noindexCount.get(slug) ?? 0) > 0 && noindexCount.get(slug)! >= localeCount(slug);
+
   const candidates = fs.readdirSync(EN).map(f => JSON.parse(fs.readFileSync(path.join(EN, f), 'utf8')))
-    .filter(a => !progress.reviewed[a.slug] && new Date(a.generatedAt).getTime() < cutoff)
+    .filter(a => !progress.reviewed[a.slug] && new Date(a.generatedAt).getTime() < cutoff && !fullyNoindexed(a.slug))
     .sort((a, b) =>
       (popular.has(b.destination) ? 1 : 0) - (popular.has(a.destination) ? 1 : 0)
       || (themeRank.get(a.theme) ?? 9) - (themeRank.get(b.theme) ?? 9)
