@@ -1,8 +1,8 @@
 {
-  "title": "Collegamenti Marittimi di Vodice e Isole 2026",
-  "metaDescription": "Scopri Vodice, Croazia, i collegamenti marittimi e le connessioni con le isole per il 2026. Accedi a Prvić, Zlarin, Kaprije e Žirje tramite Jadrolinija. Guida essenziale per i viaggi.",
+  "title": "Collegamenti Marittimi di Vodice e Isole 2027",
+  "metaDescription": "Scopri Vodice, Croazia, i collegamenti marittimi e le connessioni con le isole per il 2027. Raggiungi Prvić e Zlarin con Jadrolinija; Kaprije e Žirje sono servite da Šibenik. Guida essenziale per i viaggi.",
   "slug": "vodice-ferry-connections",
-  "content": "## Collegamenti Marittimi di Vodice\n*   Jadrolinija gestisce i principali servizi di traghetto e catamarano che collegano Vodice all'arcipelago di Sebenico (Šibenik).\n*   La principale linea locale passeggeri (ad esempio, Linea 505) collega Vodice direttamente all'isola di Prvić (Šepurine, Prvić Luka) e prosegue verso Zlarin, Kaprije e Žirje.\n*   I tempi di percorrenza variano: Prvić Šepurine dista circa 10-15 minuti, mentre Kaprije richiede circa 1 ora e 15 minuti e Žirje circa 1 ora e 45 minuti da Vodice.\n*   I prezzi dei biglietti per adulti per Prvić sono generalmente tra i 2,00 e i 3,00 euro solo andata. Le tariffe aumentano per le isole più distanti. Fare affidamento sull'acquisto di biglietti all'ultimo minuto durante l'alta stagione può spesso portare a delusioni.\n*   Gli orari estivi (giugno-settembre) prevedono più partenze giornaliere. I servizi fuori stagione operano con orari ridotti, richiedendo un'attenta pianificazione.",
+  "content": "## Collegamenti Marittimi di Vodice\n*   Jadrolinija gestisce i principali servizi di traghetto e catamarano che collegano Vodice all'arcipelago di Sebenico (Šibenik).\n*   La principale linea locale passeggeri (Linea 505) collega Vodice a Šibenik passando per Prvić (Šepurine, Prvić Luka) e Zlarin. Kaprije e Žirje si trovano su una linea Jadrolinija separata che parte da Šibenik, non da Vodice.\n*   I tempi di percorrenza variano: Prvić Šepurine dista da Vodice circa 10-15 minuti. Per Kaprije e Žirje controlla le partenze da Šibenik nell'orario di Jadrolinija.\n*   Il biglietto per adulti per Prvić Šepurine costa circa 2 euro solo andata (2,10 euro nel 2026; verifica per il 2027). Le tariffe aumentano per le isole più distanti. Fare affidamento sull'acquisto di biglietti all'ultimo minuto durante l'alta stagione può spesso portare a delusioni.\n*   Gli orari estivi (giugno-settembre) prevedono più partenze giornaliere. I servizi fuori stagione operano con orari ridotti, richiedendo un'attenta pianificazione.",
   "faq": [
     {
       "question": "Si possono trasportare auto sui traghetti da Vodice?",
@@ -17,13 +17,13 @@
       "answer": "Consulta l'orario ufficiale Jadrolinija per la stagione in corso, prestando particolare attenzione agli orari di ritorno, soprattutto per l'ultimo traghetto della giornata."
     }
   ],
-  "quickAnswer": "Vodice, Croazia, funge da snodo locale per il 'island hopping' nell'arcipelago di Sebenico. Linee regolari di traghetti e catamarani Jadrolinija collegano Vodice direttamente alla vicina isola di Prvić (Šepurine, Prvić Luka) e più lontano a Zlarin, Kaprije e Žirje, offrendo trasporti essenziali e accesso a isole libere da automobili.",
+  "quickAnswer": "Vodice, Croazia, funge da snodo locale per il 'island hopping' nell'arcipelago di Sebenico. La linea locale di Jadrolinija collega Vodice alla vicina isola di Prvić (Šepurine, Prvić Luka) e a Zlarin lungo la rotta verso Šibenik. Kaprije e Žirje sono servite da una linea separata che parte da Šibenik, quindi da Vodice si raggiungono passando per Šibenik. Le isole sono libere da automobili e le linee offrono trasporti essenziali.",
   "tableData": [],
-  "imageUrl": "https://images.pexels.com/photos/32204387/pexels-photo-32204387.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "imageAlt": "Tourists disembark the Samaria I ferry at a rocky coastline in Crete, Greece during daytime.",
-  "imageCredit": "Roberto Castano",
-  "imageCreditUrl": "https://www.pexels.com/@robcas",
-  "imageSource": "pexels",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Catamaran_Olea%2C_parked_in_%C5%A0epurine.jpg/1280px-Catamaran_Olea%2C_parked_in_%C5%A0epurine.jpg",
+  "imageAlt": "Jadrolinija catamaran Olea moored at the quay in Šepurine on Prvić island",
+  "imageCredit": "Mnalis (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Catamaran_Olea,_parked_in_%C5%A0epurine.jpg",
+  "imageSource": "wikimedia",
   "destination": "vodice",
   "destinationName": "Vodice",
   "region": "dalmatia",
@@ -31,5 +31,6 @@
   "language": "it",
   "generatedAt": "2026-05-30T10:18:52.941Z",
   "lat": 43.7608,
-  "lng": 15.7828
+  "lng": 15.7828,
+  "updatedAt": "2026-12-24T23:09:31.558Z"
 }

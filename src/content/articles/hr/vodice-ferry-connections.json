@@ -1,8 +1,8 @@
 {
-  "title": "Lučke linije i otočne veze Vodica 2026.",
-  "metaDescription": "Otkrijte vodiške lučke linije i otočne veze za 2026. godinu. Posjetite Prvić, Zlarin, Kaprije i Žirje preko Jadrolinije. Vaš vodič za putovanje.",
+  "title": "Lučke linije i otočne veze Vodica 2027.",
+  "metaDescription": "Otkrijte vodiške lučke linije i otočne veze za 2027. godinu. Na Prvić i Zlarin stižete s Jadrolinijom; na Kaprije i Žirje plovi se iz Šibenika. Vaš vodič za putovanje.",
   "slug": "vodice-ferry-connections",
-  "content": "## Vodiške brodske veze\n*   Jadrolinija upravlja primarnim linijama trajekata i katamarana koji povezuju Vodice sa Šibenskim arhipelageom.\n*   Glavna lokalna putnička linija (npr. Linija 505) povezuje Vodice izravno s otokom Prvićem (Šepurine, Prvić Luka) i nastavlja prema Zlarinu, Kapriju i Žirju.\n*   Vrijeme putovanja varira; do Prvić Šepurina traje otprilike 10-15 minuta, dok do Kaprija traje oko 1 sat i 15 minuta, a do Žirja oko 1 sat i 45 minuta od Vodica.\n*   Cijene karata za odrasle do Prvića obično su između 2,00 € i 3,00 € u jednom smjeru. Cijene su više za udaljenije otoke. Kupnja karata u zadnji trenutak tijekom sezone često može dovesti do razočaranja.\n*   Ljetni vozni red (lipanj-rujan) nudi više polazaka dnevno. Izvan sezone usluge prometuju po smanjenom rasporedu, što zahtijeva pažljivo planiranje.",
+  "content": "## Vodiške brodske veze\n*   Jadrolinija upravlja primarnim linijama trajekata i katamarana koji povezuju Vodice sa Šibenskim arhipelageom.\n*   Glavna lokalna putnička linija (linija 505) plovi između Vodica i Šibenika preko Prvića (Šepurine, Prvić Luka) i Zlarina. Kaprije i Žirje nalaze se na zasebnoj liniji Jadrolinije koja polazi iz Šibenika, a ne iz Vodica.\n*   Vrijeme putovanja varira; do Prvić Šepurina iz Vodica traje otprilike 10-15 minuta. Za Kaprije i Žirje provjerite polaske iz Šibenika u voznom redu Jadrolinije.\n*   Karta za odrasle do Prvić Šepurina u jednom smjeru košta oko 2 € (2,10 € u 2026.; provjerite za 2027.). Cijene su više za udaljenije otoke. Kupnja karata u zadnji trenutak tijekom sezone često može dovesti do razočaranja.\n*   Ljetni vozni red (lipanj-rujan) nudi više polazaka dnevno. Izvan sezone usluge prometuju po smanjenom rasporedu, što zahtijeva pažljivo planiranje.",
   "faq": [
     {
       "question": "Mogu li se automobili prevoziti trajektima iz Vodica?",
@@ -17,13 +17,13 @@
       "answer": "Konzultirajte službeni vozni red Jadrolinije za tekuću sezonu, obraćajući posebnu pozornost na vrijeme povratnog putovanja, osobito za zadnji brod tog dana."
     }
   ],
-  "quickAnswer": "Vodice u Hrvatskoj služe kao lokalno središte za otočna putovanja po Šibenskom arhipelageu. Redovne linije Jadrolinije brodova i katamarana povezuju Vodice izravno s obližnjim otokom Prvićem (Šepurine, Prvić Luka) i dalje do Zlarina, Kaprija i Žirja, nudeći ključan prijevoz i pristup otocima bez automobila.",
+  "quickAnswer": "Vodice u Hrvatskoj služe kao lokalno središte za otočna putovanja po Šibenskom arhipelagu. Lokalna linija Jadrolinije povezuje Vodice s obližnjim otokom Prvićem (Šepurine, Prvić Luka) i sa Zlarinom na putu prema Šibeniku. Na Kaprije i Žirje plovi zasebna linija iz Šibenika, pa se iz Vodica do njih stiže preko Šibenika. Otoci su bez automobila, a linije nude ključan prijevoz.",
   "tableData": [],
-  "imageUrl": "https://images.pexels.com/photos/32204387/pexels-photo-32204387.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "imageAlt": "Tourists disembark the Samaria I ferry at a rocky coastline in Crete, Greece during daytime.",
-  "imageCredit": "Roberto Castano",
-  "imageCreditUrl": "https://www.pexels.com/@robcas",
-  "imageSource": "pexels",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Catamaran_Olea%2C_parked_in_%C5%A0epurine.jpg/1280px-Catamaran_Olea%2C_parked_in_%C5%A0epurine.jpg",
+  "imageAlt": "Jadrolinija catamaran Olea moored at the quay in Šepurine on Prvić island",
+  "imageCredit": "Mnalis (CC BY-SA 4.0)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Catamaran_Olea,_parked_in_%C5%A0epurine.jpg",
+  "imageSource": "wikimedia",
   "destination": "vodice",
   "destinationName": "Vodice",
   "region": "dalmatia",
@@ -31,5 +31,6 @@
   "language": "hr",
   "generatedAt": "2026-05-30T10:19:44.701Z",
   "lat": 43.7608,
-  "lng": 15.7828
+  "lng": 15.7828,
+  "updatedAt": "2026-12-24T23:09:31.558Z"
 }
